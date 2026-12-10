@@ -370,6 +370,50 @@ footer .c b{color:#fff;font-weight:600;font-family:var(--display)}
 .scale-row.low .scale-fill{background:var(--warn)} .scale-row.low .v{color:var(--warn)}
 @media (max-width:460px){.scale-row{grid-template-columns:1fr 70px 38px;gap:8px;font-size:.82rem}}
 
+/* módulo III · destaque normativo */
+.lead-note{border:1px solid var(--line);border-left:4px solid var(--d);background:var(--card);
+  border-radius:0 12px 12px 0;padding:20px 22px;box-shadow:var(--shadow)}
+.lead-note .eyebrow{color:var(--d)}
+.lead-note h3{font-family:var(--display);font-size:1.22rem;font-weight:700;margin-top:7px;letter-spacing:-.01em}
+.lead-note p{margin-top:9px;font-size:.95rem;color:var(--fg-2)}
+.lead-note p b{color:var(--fg)}
+/* números de mercado */
+.stat{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;
+  padding:15px 0;border-top:1px solid var(--line)}
+.stat:first-child{border-top:0}
+.stat .big{font-family:var(--display);font-size:1.85rem;font-weight:700;color:var(--d);
+  letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat .txt{font-size:.93rem;color:var(--fg-2);min-width:0}
+.stat .txt b{color:var(--fg);font-weight:600}
+/* matriz 2x2 */
+.mtx{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.mtx .q{border:1px solid var(--line);border-radius:10px;padding:15px;background:var(--card);min-width:0}
+.mtx .q .lbl{font-family:var(--display);font-size:.66rem;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--fg-3)}
+.mtx .q h4{font-size:1.02rem;font-weight:700;margin-top:5px}
+.mtx .q p{font-size:.87rem;color:var(--fg-2);margin-top:5px}
+.mtx .q.good{border-color:var(--s);background:var(--s-wash)} .mtx .q.good h4{color:var(--s)}
+.mtx .q.warn{border-color:var(--warn);background:var(--warn-wash)} .mtx .q.warn h4{color:var(--warn)}
+.mtx .q.cold h4{color:var(--fg-3)}
+@media (max-width:460px){.mtx{grid-template-columns:1fr}}
+/* linha do tempo normativa */
+.law{display:grid;gap:0}
+.law-item{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.law-item:first-child{border-top:0}
+.law-item.now{background:var(--warn-wash);margin-inline:-14px;padding-inline:14px;border-radius:8px}
+.law-t{font-family:var(--display);font-weight:700;font-size:.8rem;color:var(--accent);padding-top:2px}
+.law-item.now .law-t{color:var(--warn)}
+.law-b h4{font-size:.98rem;font-weight:600}
+.law-b p{color:var(--fg-2);font-size:.89rem;margin-top:4px}
+@media (max-width:460px){.law-item{grid-template-columns:1fr;gap:4px}}
+/* passos numerados em linha */
+.steps5{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(168px,1fr))}
+.st{border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:8px;
+  padding:14px;background:var(--card);min-width:0}
+.st .n{font-family:var(--display);font-size:.68rem;font-weight:700;letter-spacing:.1em;color:var(--accent)}
+.st h4{font-size:.98rem;font-weight:600;margin-top:4px}
+.st p{font-size:.86rem;color:var(--fg-2);margin-top:5px}
+.st .say{font-size:.84rem;color:var(--fg-3);margin-top:7px;font-style:italic}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
@@ -423,8 +467,8 @@ footer .c b{color:#fff;font-weight:600;font-family:var(--display)}
   <div class="wrap">
     <div class="rail" role="tablist">
       <button class="stop" role="tab" data-mod="m1" aria-selected="false"><b>M1</b> Ponto de Partida <small>Out/26</small></button>
-      <button class="stop" role="tab" data-mod="m2" aria-selected="true"><b>M2</b> Comunicação Assertiva <small>Nov/26</small></button>
-      <button class="stop" role="tab" data-mod="m3" aria-selected="false"><b>M3</b> Inteligência Emocional <small>Dez/26</small></button>
+      <button class="stop" role="tab" data-mod="m2" aria-selected="false"><b>M2</b> Comunicação Assertiva <small>Nov/26</small></button>
+      <button class="stop" role="tab" data-mod="m3" aria-selected="true"><b>M3</b> Inteligência Emocional <small>Dez/26</small></button>
       <button class="stop" role="tab" data-mod="m4" aria-selected="false"><b>M4</b> Gestão de Pessoas <small>Dez/26</small></button>
       <button class="stop" role="tab" data-mod="m5" aria-selected="false"><b>M5</b> Gestão de Performance <small>Fev/27</small></button>
       <button class="stop" role="tab" data-mod="m6" aria-selected="false"><b>M6</b> Líder do Futuro <small>Mar/27</small></button>
@@ -2404,11 +2448,1241 @@ footer .c b{color:#fff;font-weight:600;font-family:var(--display)}
 
 </div><!-- /mod-m2 -->
 
-<div id="mod-m3" hidden><div class="panel"><div class="wrap"><div class="soon">
-  <div class="m">M3</div><h2>Inteligência Emocional</h2>
-  <p>Segurança psicológica e gestão de conflitos. O tema chega logo depois do que foi observado no Módulo II: o conflito entre a operação e a manutenção. Conteúdo publicado após a realização nas duas unidades.</p>
-  <span class="pill when">Polo GO 30/11 · Polo SP 03/12 · Mentoria 04/12</span>
-</div></div></div></div>
+<div id="mod-m3" hidden>
+<div class="tabbar">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Seções do Módulo III">
+      <button class="tab" role="tab" data-mod="m3" data-tab="visao" aria-selected="true">Visão geral</button>
+      <button class="tab" role="tab" data-mod="m3" data-tab="polosp" aria-selected="false">Polo SP</button>
+      <button class="tab" role="tab" data-mod="m3" data-tab="pologo" aria-selected="false">Polo GO</button>
+      <button class="tab" role="tab" data-mod="m3" data-tab="mentoria" aria-selected="false">Mentoria dos Coordenadores</button>
+      <button class="tab" role="tab" data-mod="m3" data-tab="nr1" aria-selected="false">NR-1 e Segurança Psicológica</button>
+      <button class="tab" role="tab" data-mod="m3" data-tab="pesquisa" aria-selected="false">Pesquisas e Percepções</button>
+      <button class="tab" role="tab" data-mod="m3" data-tab="rh" aria-selected="false">Plano de Ação para o RH</button>
+      <button class="tab" role="tab" data-mod="m3" data-tab="materiais" aria-selected="false">Materiais</button>
+    </div>
+  </div>
+</div>
+<div class="panel" id="pane-m3-visao">
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Módulo III · Novembro e dezembro/2026</div>
+      <h2>Números do módulo</h2>
+      <p>O Módulo III fecha o primeiro ciclo do programa e é o mais denso em conteúdo normativo: além de inteligência emocional e gestão de conflitos, traz a NR-1 e a responsabilidade legal da empresa sobre os riscos psicossociais.</p>
+    </div>
+    <div class="nums">
+      <div class="num"><div class="v">31</div><div class="k">Líderes avaliaram o módulo</div><div class="n">21 no Polo SP · 10 no Polo GO</div></div>
+      <div class="num hi"><div class="v">9,8</div><div class="k">Nota média de recomendação</div><div class="n">NPS 100 · nenhum detrator</div></div>
+      <div class="num"><div class="v">87%</div><div class="k">Aproveitamento na aprendizagem</div><div class="n">Média de 4,35 acertos em 5 questões</div></div>
+      <div class="num"><div class="v">7</div><div class="k">Coordenadores na pesquisa de NR-1</div><div class="n">Primeira medição de preparo da LOTS</div></div>
+      <div class="num"><div class="v">10</div><div class="k">Atividades práticas</div><div class="n">Testes, análise de risco e mediação</div></div>
+      <div class="num"><div class="v">12h30</div><div class="k">Carga horária entregue</div><div class="n">5h × 2 turmas + 2h30 de mentoria</div></div>
+      <div class="num"><div class="v">8</div><div class="k">Questões do quiz de NR-1</div><div class="n">Aplicado à coordenação na mentoria</div></div>
+      <div class="num hi"><div class="v">62</div><div class="k">Riscos a mapear em campo</div><div class="n">2 por líder, até o Módulo IV</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Datas</div>
+      <h2>Quando aconteceu</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="eyebrow">Polo GO</div><h4 style="font-size:1.1rem;margin-top:6px">30 de novembro</h4><p style="font-size:.9rem;color:var(--fg-2);margin-top:7px">Encontro presencial de 5h com a turma de líderes operacionais.</p></div>
+      <div class="card"><div class="eyebrow">Polo SP</div><h4 style="font-size:1.1rem;margin-top:6px">3 de dezembro</h4><p style="font-size:.9rem;color:var(--fg-2);margin-top:7px">Encontro presencial de 5h com a turma de líderes operacionais.</p></div>
+      <div class="card"><div class="eyebrow">Mentoria</div><h4 style="font-size:1.1rem;margin-top:6px">4 de dezembro</h4><p style="font-size:.9rem;color:var(--fg-2);margin-top:7px">Sessão online de 2h30 com os coordenadores das duas unidades.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">O que o módulo entrega</div>
+      <h2>Objetivos de aprendizagem</h2>
+      <p>O Módulo I olhou para dentro, o Módulo II para a mensagem. O Módulo III olha para a emoção — a do líder e a da equipe — e para o que a lei agora exige que a empresa faça com ela.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card"><h4 style="color:var(--accent);font-size:1.05rem">Reconhecer</h4><p style="font-size:.9rem;color:var(--fg-2);margin-top:7px">As cinco dimensões da inteligência emocional e, em especial, a diferença entre autocontrole e passividade.</p></div>
+      <div class="card"><h4 style="color:var(--accent);font-size:1.05rem">Identificar</h4><p style="font-size:.9rem;color:var(--fg-2);margin-top:7px">Os riscos psicossociais presentes no próprio turno, com o vocabulário que a NR-1 passou a exigir.</p></div>
+      <div class="card"><h4 style="color:var(--accent);font-size:1.05rem">Escolher</h4><p style="font-size:.9rem;color:var(--fg-2);margin-top:7px">A estratégia de conflito adequada a cada situação, em vez de usar sempre a mesma.</p></div>
+      <div class="card"><h4 style="color:var(--accent);font-size:1.05rem">Mediar</h4><p style="font-size:.9rem;color:var(--fg-2);margin-top:7px">Um conflito entre duas pessoas com imparcialidade, da separação das partes até o acordo com acompanhamento.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Estrutura do encontro</div>
+      <h2>Como foram as 5 horas</h2>
+      <p>Três blocos de conteúdo, com a análise de risco psicossocial como atividade central.</p>
+    </div>
+    <div class="card">
+      <div class="tl">
+        <div class="tl-item"><div class="tl-t">00:00<br>00:30</div><div class="tl-b"><h4>Abertura e retrovisor</h4><p>Relato das três missões de feedback do Módulo II, com pontuação no Ranking.</p></div></div>
+        <div class="tl-item"><div class="tl-t">00:30<br>01:45</div><div class="tl-b"><h4>Inteligência emocional</h4><p>Por que o líder precisa dela, as cinco dimensões de Goleman, o teste do painel emocional e a armadilha da passividade.</p></div></div>
+        <div class="tl-item"><div class="tl-t">01:45<br>02:00</div><div class="tl-b"><h4>Intervalo</h4><p>Coffee break.</p></div></div>
+        <div class="tl-item"><div class="tl-t">02:00<br>03:15</div><div class="tl-b"><h4>Segurança psicológica e NR-1</h4><p>O conceito de Edmondson, o que mudou na norma, os oito fatores de risco psicossocial, a atividade de análise de risco e o papel do líder em cinco passos.</p></div></div>
+        <div class="tl-item"><div class="tl-t">03:15<br>04:35</div><div class="tl-b"><h4>Gestão de conflitos</h4><p>Conflito × confronto, as cinco estratégias de Thomas-Kilmann, imparcialidade e a Rota da Mediação em seis paradas.</p></div></div>
+        <div class="tl-item"><div class="tl-t">04:35<br>05:00</div><div class="tl-b"><h4>Fechamento</h4><p>A missão Radar do turno até o Módulo IV e a avaliação do encontro.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">O coração do módulo</div>
+      <h2>As 10 atividades e por que cada uma existe</h2>
+      <p>Como nos módulos anteriores, o objetivo técnico de cada atividade — é esta a leitura que permite ao RH e à gerência cobrar o resultado certo na operação.</p>
+    </div>
+    <div class="act">
+
+      <div class="act-row"><div class="act-n">01</div><div class="act-b">
+        <h4>Retrovisor das três missões do Módulo II <span class="pill">Abertura</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> cobrar o feedback corretivo, o de reconhecimento e o pedido de feedback ao coordenador. É também o momento em que a diferença de adesão entre os dois polos ficou visível — e virou o primeiro ponto de atenção levado à coordenação.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">02</div><div class="act-b">
+        <h4>Como está o meu painel emocional? <span class="pill teste">Teste individual</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> dar ao líder um retrato das cinco dimensões da inteligência emocional, com 20 frases avaliadas de 1 a 5. A metáfora do painel é deliberada numa operação de transporte: o líder acostumado a olhar o painel do caminhão passa a olhar o próprio. O resultado é só dele.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">03</div><div class="act-b">
+        <h4>Autocontrole ou passividade? <span class="pill jogo">Classificação em grupo</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> desfazer a confusão mais comum e mais cara do tema. Dezesseis situações para classificar. Calar para não criar clima parece equilíbrio e é o começo do efeito panela de pressão: quem engole hoje explode amanhã. Foi a questão com mais erro na avaliação de aprendizagem.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">04</div><div class="act-b">
+        <h4>Em que zona está a minha equipe? <span class="pill ind">Individual · caderno</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> aplicar a matriz de Amy Edmondson ao próprio turno. As quatro zonas — conforto, apatia, ansiedade e alta performance — mostram que segurança psicológica não é clima bom: é exigência alta <i>com</i> liberdade para falar.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">05</div><div class="act-b">
+        <h4>Análise de Risco <span class="pill teste">Atividade central · trios</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> esta é a atividade que prepara a missão e materializa a NR-1. Cada trio recebe quatro situações comuns do dia a dia e precisa encontrar os riscos psicossociais escondidos nelas. Treina o olhar que a norma agora exige do primeiro nível de liderança — porque quem está perto da equipe todos os dias é o líder.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">06</div><div class="act-b">
+        <h4>O papel do líder em 5 passos <span class="pill">Todos juntos</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> dar um protocolo simples — ver, perguntar, ouvir, encaminhar e acompanhar — com a fala pronta de cada passo. E, principalmente, os quatro limites: não diagnosticar, não expor a pessoa, não prometer segredo quando há risco à vida e não resolver assédio na conversa informal.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">07</div><div class="act-b">
+        <h4>O meu estilo em conflitos <span class="pill teste">Teste individual</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> identificar a estratégia preferida de cada líder entre as cinco de Thomas-Kilmann. O problema nunca é a estratégia: é usar sempre a mesma, em qualquer situação. O teste liga o resultado ao perfil DISC medido no Módulo I.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">08</div><div class="act-b">
+        <h4>Qual estratégia para cada caso <span class="pill case">10 situações</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> treinar a escolha com dez situações reais e o risco de usar sempre a mesma saída. A regra que fica: em segurança, o líder compete — a regra não se negocia, mas explica o porquê e ouve depois.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">09</div><div class="act-b">
+        <h4>Em qual armadilha eu já caí? <span class="pill ind">Autoavaliação</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> confrontar o líder com as cinco armadilhas que destroem a confiança — proteger o amigo, ouvir só um lado, dar razão a quem grita mais, decidir pela fofoca e tomar partido em público. Numa operação em que o líder veio da base, proteger o antigo colega é a mais frequente.</p>
+      </div></div>
+
+      <div class="act-row"><div class="act-n">10</div><div class="act-b">
+        <h4>A Rota da Mediação em 6 paradas <span class="pill case">Prática</span></h4>
+        <p class="act-obj"><b>Objetivo:</b> dar um roteiro de mediação que o líder consiga executar: esfriar, ouvir em separado, reunir com regras, separar fatos de interesses, construir opções e fechar acordo com acompanhamento. O "A" do SCI+A do Módulo II volta aqui — sem acordo e sem retorno, o conflito reaparece.</p>
+      </div></div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Entre o M3 e o M4</div>
+      <h2>Desafio de aplicabilidade: Radar do turno</h2>
+      <p>Uma única missão, deliberadamente. Ela é o primeiro exercício real de NR-1 feito pela liderança da LOTS.</p>
+    </div>
+    <div class="card">
+      <h4 style="font-size:1.12rem">Mapear 2 riscos psicossociais da própria equipe e levar ao coordenador</h4>
+      <p style="font-size:.95rem;color:var(--fg-2);margin-top:9px">Com a mesma fórmula do Módulo I: <b>dado</b> (o que foi observado, com frequência e quem é afetado, sem expor nomes), <b>impacto</b> (o efeito na equipe, na segurança, no clima e no resultado) e <b>proposta</b> (o que ele sugere e o que precisa da coordenação). O registro é no Caderno do Líder, com espaço para a resposta do coordenador.</p>
+      <div class="grid g3" style="margin-top:16px">
+        <div style="border-top:3px solid var(--accent);padding-top:11px"><div class="eyebrow">Dado</div><p style="font-size:.88rem;color:var(--fg-2);margin-top:5px">O que observei: fatos, frequência, quem é afetado.</p></div>
+        <div style="border-top:3px solid var(--accent);padding-top:11px"><div class="eyebrow">Impacto</div><p style="font-size:.88rem;color:var(--fg-2);margin-top:5px">O efeito na equipe, na segurança, no clima e no resultado.</p></div>
+        <div style="border-top:3px solid var(--accent);padding-top:11px"><div class="eyebrow">Proposta</div><p style="font-size:.88rem;color:var(--fg-2);margin-top:5px">O que sugiro fazer e o que preciso da coordenação.</p></div>
+      </div>
+    </div>
+    <div class="note warn" style="margin-top:14px">
+      <h4>Esta missão só funciona com retorno</h4>
+      <p>A orientação dada à coordenação foi explícita: agradecer, <b>não minimizar</b> — nada de "isso é normal aqui" —, perguntar mais, combinar o retorno com data, registrar e, quando couber, levar ao SESMT ou ao RH.</p>
+      <p>Se o líder levar um risco e não tiver retorno, ele não leva o próximo. E aí a empresa perde o sensor mais próximo da operação, justamente no momento em que a NR-1 passou a exigir que ele exista.</p>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="panel" id="pane-m3-polosp" hidden>
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Turma presencial · 3 de dezembro</div>
+      <h2>Polo SP</h2>
+      <p>A turma deu ao módulo a melhor avaliação de todo o programa — e, ao mesmo tempo, é a que acumula os dois pontos de atenção mais sérios levados à coordenação.</p>
+    </div>
+    <div class="nums">
+      <div class="num"><div class="v">21</div><div class="k">Avaliações respondidas</div><div class="n">De 31 no total</div></div>
+      <div class="num hi"><div class="v">10,0</div><div class="k">Nota média de recomendação</div><div class="n">Todos os 21 deram nota 10</div></div>
+      <div class="num"><div class="v">89%</div><div class="k">Aproveitamento na aprendizagem</div><div class="n">Acima da média do programa</div></div>
+      <div class="num"><div class="v">13</div><div class="k">Percebem riscos na equipe</div><div class="n">De 21 · 8 disseram nunca ou raramente</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Avaliação do módulo</h2>
+      <p>Vinte dos 21 líderes classificaram o encontro como ótimo, e todos recomendariam com nota máxima.</p></div>
+    <div class="card">
+      <div class="sb">
+        <div class="sb-row"><div class="q">O que achou do Módulo III</div>
+          <div class="sb-track">
+            <div class="sb-seg ok" style="width:95.2%">Ótimo · 20</div>
+            <div class="sb-seg bo" style="width:4.8%">1</div>
+          </div></div>
+      </div>
+      <div class="legend"><span><i style="background:var(--s)"></i> Ótimo</span><span><i style="background:var(--accent)"></i> Bom</span></div>
+      <p style="font-size:.88rem;color:var(--fg-2);margin-top:14px">É a primeira vez no programa que uma turma inteira dá nota 10. Comparando com o próprio histórico do Polo SP — 9,1 no Módulo I e 9,95 no Módulo II —, a curva é consistentemente de alta.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Riscos psicossociais percebidos na equipe</h2>
+      <p>Com que frequência o líder percebe riscos afetando a sua equipe.</p></div>
+    <div class="card">
+      <div class="bars">
+        <div class="bar-row neutral"><div class="lbl">Às vezes</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">8</div></div>
+        <div class="bar-row neutral"><div class="lbl">Raramente</div><div class="bar-track"><div class="bar-fill" style="width:75%"></div></div><div class="val">6</div></div>
+        <div class="bar-row neutral"><div class="lbl">Frequentemente</div><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><div class="val">4</div></div>
+        <div class="bar-row neutral"><div class="lbl">Nunca</div><div class="bar-track"><div class="bar-fill" style="width:25%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Sempre</div><div class="bar-track"><div class="bar-fill" style="width:12.5%"></div></div><div class="val">1</div></div>
+      </div>
+      <p style="font-size:.78rem;color:var(--fg-3);margin-top:12px">13 de 21 percebem riscos ao menos às vezes; 8 responderam nunca ou raramente.</p>
+    </div>
+    <div class="note" style="margin-top:14px">
+      <p>A diferença em relação ao Polo GO — onde 9 de 10 percebem riscos — merece leitura cuidadosa. Pode significar menos exposição real, mas também menos repertório para nomear o que se vê: até este módulo, a liderança não tinha o vocabulário de risco psicossocial. A missão Radar do turno é justamente o teste disso.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Maiores vulnerabilidades, na visão da turma</h2>
+      <p>Até três escolhas por líder. 39 citações no total.</p></div>
+    <div class="card">
+      <div class="bars">
+        <div class="bar-row dd"><div class="lbl">Sobrecarga, jornada longa e falta de pessoal</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">12</div></div>
+        <div class="bar-row neutral"><div class="lbl">Falta de reconhecimento</div><div class="bar-track"><div class="bar-fill" style="width:58.3%"></div></div><div class="val">7</div></div>
+        <div class="bar-row neutral"><div class="lbl">Comunicação falha entre áreas</div><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><div class="val">6</div></div>
+        <div class="bar-row neutral"><div class="lbl">Metas e cobranças sem recursos</div><div class="bar-track"><div class="bar-fill" style="width:41.7%"></div></div><div class="val">5</div></div>
+        <div class="bar-row ii"><div class="lbl">Conflitos entre áreas não resolvidos</div><div class="bar-track"><div class="bar-fill" style="width:41.7%"></div></div><div class="val">5</div></div>
+        <div class="bar-row neutral"><div class="lbl">Falta de canal para encaminhar</div><div class="bar-track"><div class="bar-fill" style="width:16.7%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Desrespeito, piadas ou assédio</div><div class="bar-track"><div class="bar-fill" style="width:8.3%"></div></div><div class="val">1</div></div>
+        <div class="bar-row neutral"><div class="lbl">Medo de falar ou de errar</div><div class="bar-track"><div class="bar-fill" style="width:8.3%"></div></div><div class="val">1</div></div>
+      </div>
+    </div>
+    <div class="note warn" style="margin-top:14px">
+      <h4>Os conflitos entre áreas aparecem — mas só aqui</h4>
+      <p>Cinco líderes do Polo SP marcaram "conflitos entre turnos ou áreas que não são resolvidos" como uma das maiores vulnerabilidades da LOTS. No Polo GO, <b>nenhum</b> marcou. É a terceira medição consecutiva em que o tema aparece no questionário anônimo e não aparece na conversa aberta da sala.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Percepções da facilitadora</h2></div>
+    <div class="note warn">
+      <h4>Aderência baixa às missões do Módulo II</h4>
+      <p>Cerca de metade da turma não cumpriu o desafio de feedback e não lançou os registros no sistema. É um ponto de atenção sério: feedback é tema central de todo o programa, e o Módulo II dedicou um encontro inteiro à técnica.</p>
+      <p>O contraste com o Polo GO, que cumpriu e trouxe exemplos, mostra que a diferença não está no conteúdo nem no material — está no acompanhamento. O pedido à coordenação foi direto: cobrar e trazer o tema para debate.</p>
+    </div>
+    <div class="note warn" style="margin-top:12px">
+      <h4>O conflito entre manutenção e operação continua sem ser assumido</h4>
+      <p>Pela terceira vez, o tema não foi encarado como problema. A cada pergunta, <b>o assunto voltou leve, às vezes na brincadeira</b>, sem ser tratado como algo que precisa de solução. A forma de desviar mudou — de silêncio no Módulo II para humor agora —, mas o resultado é o mesmo.</p>
+      <p>Vale lembrar que as duas ausências do Polo SP no Módulo II foram dos líderes da manutenção, e que os cinco únicos registros de "conflitos entre áreas" na pesquisa vieram desta turma.</p>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="panel" id="pane-m3-pologo" hidden>
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Turma presencial · 30 de novembro</div>
+      <h2>Polo GO</h2>
+      <p>A turma que cumpriu as missões do módulo anterior — e a que mais enxerga riscos psicossociais na própria equipe.</p>
+    </div>
+    <div class="nums">
+      <div class="num"><div class="v">10</div><div class="k">Avaliações respondidas</div><div class="n">De 31 no total</div></div>
+      <div class="num"><div class="v">9,6</div><div class="k">Nota média de recomendação</div><div class="n">NPS 100 · nenhum detrator</div></div>
+      <div class="num"><div class="v">84%</div><div class="k">Aproveitamento na aprendizagem</div><div class="n">Média de 4,2 acertos em 5</div></div>
+      <div class="num hi"><div class="v">9</div><div class="k">Percebem riscos na equipe</div><div class="n">De 10 — a maior proporção do programa</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Avaliação do módulo</h2></div>
+    <div class="card">
+      <div class="sb">
+        <div class="sb-row"><div class="q">O que achou do Módulo III</div>
+          <div class="sb-track">
+            <div class="sb-seg ok" style="width:90%">Ótimo · 9</div>
+            <div class="sb-seg bo" style="width:10%">1</div>
+          </div></div>
+      </div>
+      <div class="legend"><span><i style="background:var(--s)"></i> Ótimo</span><span><i style="background:var(--accent)"></i> Bom</span></div>
+      <p style="font-size:.88rem;color:var(--fg-2);margin-top:14px">Nota média 9,6, com nenhuma avaliação regular ou ruim. O Polo GO mantém o padrão dos módulos anteriores: avalia bem, mas é mais contido na nota máxima do que o Polo SP.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Riscos psicossociais percebidos na equipe</h2></div>
+    <div class="card">
+      <div class="bars">
+        <div class="bar-row neutral"><div class="lbl">Às vezes</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">6</div></div>
+        <div class="bar-row neutral"><div class="lbl">Frequentemente</div><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><div class="val">3</div></div>
+        <div class="bar-row neutral"><div class="lbl">Nunca</div><div class="bar-track"><div class="bar-fill" style="width:16.7%"></div></div><div class="val">1</div></div>
+      </div>
+      <p style="font-size:.78rem;color:var(--fg-3);margin-top:12px">9 de 10 percebem riscos ao menos às vezes. Nenhum respondeu "raramente".</p>
+    </div>
+    <div class="note" style="margin-top:14px">
+      <h4>A turma que mais enxerga</h4>
+      <p>90% contra 62% no Polo SP. Lido junto com a adesão às missões do Módulo II — que esta turma cumpriu e a outra não —, o dado sugere uma liderança mais atenta ao que acontece com a equipe, e não necessariamente um ambiente mais problemático.</p>
+      <p>Para a missão Radar do turno, isso é um ativo: é provável que os relatos mais consistentes venham daqui.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Maiores vulnerabilidades, na visão da turma</h2>
+      <p>Até três escolhas por líder. 28 citações no total.</p></div>
+    <div class="card">
+      <div class="bars">
+        <div class="bar-row dd"><div class="lbl">Sobrecarga, jornada longa e falta de pessoal</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">9</div></div>
+        <div class="bar-row neutral"><div class="lbl">Falta de reconhecimento</div><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div><div class="val">6</div></div>
+        <div class="bar-row neutral"><div class="lbl">Metas e cobranças sem recursos</div><div class="bar-track"><div class="bar-fill" style="width:55.6%"></div></div><div class="val">5</div></div>
+        <div class="bar-row neutral"><div class="lbl">Falta de canal para encaminhar</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">3</div></div>
+        <div class="bar-row neutral"><div class="lbl">Comunicação falha entre áreas</div><div class="bar-track"><div class="bar-fill" style="width:22.2%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Medo de falar ou de errar</div><div class="bar-track"><div class="bar-fill" style="width:22.2%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Trabalho isolado e segurança na estrada</div><div class="bar-track"><div class="bar-fill" style="width:11.1%"></div></div><div class="val">1</div></div>
+      </div>
+    </div>
+    <div class="note" style="margin-top:14px">
+      <p>Nove dos dez líderes marcaram sobrecarga — a maior proporção de qualquer item em qualquer turma do programa. E três marcaram "falta de um canal claro para encaminhar casos", proporcionalmente o dobro do Polo SP: aqui o líder percebe o risco e não sabe para onde levá-lo.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Percepções da facilitadora</h2></div>
+    <div class="note good">
+      <h4>A turma mais comprometida com os desafios</h4>
+      <p>Os líderes do Polo GO cumpriram as três missões do Módulo II e trouxeram exemplos concretos para o encontro. O recado dado à coordenação foi de reconhecer e manter o ritmo — comportamento que se sustenta precisa ser visto e dito.</p>
+    </div>
+    <div class="note warn" style="margin-top:12px">
+      <h4>A NR-1 ainda está distante da liderança</h4>
+      <p>Vale para os dois polos: os líderes precisam aprender a identificar os riscos psicossociais da área <i>antes</i> que virem um problema. O conteúdo foi bem absorvido — 100% acertaram a questão sobre o que a NR-1 exige —, mas reconhecer a norma na prova é diferente de enxergar o risco no turno. É exatamente para isso que existe o desafio do Módulo III.</p>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="panel" id="pane-m3-mentoria" hidden>
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Sessão online · 4 de dezembro</div>
+      <h2>Mentoria dos Coordenadores</h2>
+      <p>Encontro de 2h30 com um objetivo a mais que nos módulos anteriores: além de alinhar e apoiar, esta mentoria <b>mediu</b> — pela primeira vez — como a coordenação avalia o preparo da LOTS para a NR-1.</p>
+    </div>
+    <div class="nums">
+      <div class="num"><div class="v">7</div><div class="k">Coordenadores responderam</div><div class="n">Pesquisa própria da coordenação</div></div>
+      <div class="num"><div class="v">2h30</div><div class="k">Duração</div><div class="n">Cinco blocos</div></div>
+      <div class="num"><div class="v">8</div><div class="k">Questões do quiz de NR-1</div><div class="n">Segurança psicológica, norma e conduta</div></div>
+      <div class="num hi"><div class="v">1</div><div class="k">Avalia o preparo como muito baixo</div><div class="n">De 7 · outros 4 dizem médio</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Roteiro da sessão</h2></div>
+    <div class="grid g4">
+      <div class="card"><div class="eyebrow">01 · Alinhar</div><h4 style="font-size:1rem;margin-top:6px">Os temas do Módulo III</h4><p style="font-size:.89rem;color:var(--fg-2);margin-top:7px">O que os líderes viram e como isso aparece no turno.</p></div>
+      <div class="card"><div class="eyebrow">02 · Aprofundar</div><h4 style="font-size:1rem;margin-top:6px">Segurança psicológica e NR-1</h4><p style="font-size:.89rem;color:var(--fg-2);margin-top:7px">O que cabe à coordenação, como atuar e onde se informar.</p></div>
+      <div class="card"><div class="eyebrow">03 · Ler</div><h4 style="font-size:1rem;margin-top:6px">Os resultados das avaliações</h4><p style="font-size:.89rem;color:var(--fg-2);margin-top:7px">Reação, opinião e aprendizagem, com as vulnerabilidades apontadas.</p></div>
+      <div class="card"><div class="eyebrow">04 · Apoiar</div><h4 style="font-size:1rem;margin-top:6px">A missão dos líderes</h4><p style="font-size:.89rem;color:var(--fg-2);margin-top:7px">Receber os riscos que os líderes vão trazer, e dar retorno.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Como a coordenação avalia a LOTS</h2>
+      <p>Sete respostas. Esta é a primeira vez que a coordenação é consultada diretamente sobre segurança psicológica e preparo normativo.</p></div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="eyebrow">Preparo da LOTS para gerenciar riscos psicossociais, como pede a NR-1</div>
+        <div class="bars" style="margin-top:12px">
+          <div class="bar-row cc"><div class="lbl">Médio</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">4</div></div>
+          <div class="bar-row ss"><div class="lbl">Alto</div><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><div class="val">2</div></div>
+          <div class="bar-row dd"><div class="lbl">Muito baixo</div><div class="bar-track"><div class="bar-fill" style="width:25%"></div></div><div class="val">1</div></div>
+        </div>
+        <p style="font-size:.88rem;color:var(--fg-2);margin-top:13px">Nenhum coordenador avaliou o preparo como "muito alto". A leitura honesta: a própria coordenação não considera a empresa pronta.</p>
+      </div>
+      <div class="card">
+        <div class="eyebrow">O quanto cada um se sente preparado para fazer a sua parte</div>
+        <div class="bars" style="margin-top:12px">
+          <div class="bar-row ss"><div class="lbl">Preparado</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">4</div></div>
+          <div class="bar-row cc"><div class="lbl">Razoavelmente</div><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><div class="val">2</div></div>
+          <div class="bar-row dd"><div class="lbl">Pouco preparado</div><div class="bar-track"><div class="bar-fill" style="width:25%"></div></div><div class="val">1</div></div>
+        </div>
+        <p style="font-size:.88rem;color:var(--fg-2);margin-top:13px">Seis de sete sabem a quem encaminhar um caso de assédio ou sobrecarga; um respondeu "mais ou menos". Esse um é o que mais importa: na hora do caso, é ele que não vai saber o caminho.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Onde a coordenação vê a LOTS mais vulnerável na NR-1</h2>
+      <p>Até três escolhas por coordenador. É o diagnóstico interno mais direto que o programa produziu até aqui.</p></div>
+    <div class="card">
+      <div class="bars">
+        <div class="bar-row dd"><div class="lbl">Riscos sem diagnóstico ou fora do PGR</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">3</div></div>
+        <div class="bar-row dd"><div class="lbl">Lideranças sem preparo para identificar e encaminhar</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">3</div></div>
+        <div class="bar-row cc"><div class="lbl">Falta de retorno às demandas dos líderes</div><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Indicadores pouco acompanhados</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">1</div></div>
+        <div class="bar-row neutral"><div class="lbl">Canal de denúncia pouco claro ou confiável</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">1</div></div>
+        <div class="bar-row neutral"><div class="lbl">Escalas e jornadas que geram sobrecarga</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">1</div></div>
+      </div>
+    </div>
+    <div class="note warn" style="margin-top:14px">
+      <h4>Os dois primeiros itens são exatamente o que a norma cobra</h4>
+      <p>"Riscos sem diagnóstico ou fora do PGR" é o descumprimento direto da NR-1. "Lideranças sem preparo para identificar e encaminhar" é a causa pela qual o primeiro item persiste — sem o líder enxergando, não há o que inventariar.</p>
+      <p>O terceiro, "falta de retorno às demandas trazidas pelos líderes", é o que fecha o ciclo no lugar errado: ainda que o líder perceba e relate, o silêncio ensina que não vale a pena relatar de novo. Os três apontam para a mesma correção, e ela está na aba <b>Plano de Ação para o RH</b>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Riscos que a coordenação mais percebe</h2>
+      <p>Visão da coordenação sobre o dia a dia da LOTS, para comparar com a dos líderes.</p></div>
+    <div class="card">
+      <div class="bars">
+        <div class="bar-row dd"><div class="lbl">Sobrecarga e falta de pessoal</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="val">6</div></div>
+        <div class="bar-row neutral"><div class="lbl">Conflitos entre pessoas, turnos ou áreas</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Pressão do cliente</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Comunicação falha entre áreas e níveis</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Jornada longa, dobras e pausas curtas</div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div><div class="val">2</div></div>
+        <div class="bar-row neutral"><div class="lbl">Falta de reconhecimento</div><div class="bar-track"><div class="bar-fill" style="width:16.7%"></div></div><div class="val">1</div></div>
+        <div class="bar-row neutral"><div class="lbl">Falta de clareza de papéis ou de autonomia</div><div class="bar-track"><div class="bar-fill" style="width:16.7%"></div></div><div class="val">1</div></div>
+        <div class="bar-row neutral"><div class="lbl">Metas e prazos sem recursos</div><div class="bar-track"><div class="bar-fill" style="width:16.7%"></div></div><div class="val">1</div></div>
+      </div>
+      <p style="font-size:.78rem;color:var(--fg-3);margin-top:12px">6 dos 7 coordenadores marcaram sobrecarga e falta de pessoal — a mesma convergência observada entre os líderes.</p>
+    </div>
+    <div class="note plum" style="margin-top:14px">
+      <p>Dois itens aparecem aqui e não na lista dos líderes: a <b>pressão do cliente</b> (2 citações) e a <b>falta de clareza de papéis ou de autonomia</b> (1). A segunda é a confirmação, por outro caminho, do ponto levantado no Módulo II sobre a fronteira entre operação e manutenção.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>O que a coordenação pede</h2>
+      <p>Respostas abertas sobre o que precisam para se sentir preparados e o que a LOTS deveria priorizar.</p></div>
+    <div class="grid g2">
+      <div class="card" style="border-top:3px solid var(--accent)">
+        <div class="eyebrow">Para se sentirem preparados</div>
+        <h4 style="font-size:1.05rem;margin-top:6px">Sete respostas, uma única palavra</h4>
+        <p style="font-size:.92rem;color:var(--fg-2);margin-top:9px">Todas as sete respostas citam <b>treinamento</b> ou interação. "Treinamento em todos os níveis de gestão e divulgação de comunicados ao público operacional." · "Treinamentos focados com todos os integrantes." · "Treinamento presencial, com todo o time."</p>
+        <p style="font-size:.88rem;color:var(--fg-3);margin-top:10px">A convergência é total e merece ser lida literalmente: a coordenação não está pedindo mais informação, está pedindo preparo formal — e para além dela, para a operação.</p>
+      </div>
+      <div class="card" style="border-top:3px solid var(--accent)">
+        <div class="eyebrow">O que a LOTS deveria priorizar · 4 de 7 responderam</div>
+        <h4 style="font-size:1.05rem;margin-top:6px">Aproximação entre áreas</h4>
+        <p style="font-size:.92rem;color:var(--fg-2);margin-top:9px">"Acolhimento e aproximação entre áreas." · "Mais interação." · "Elaborar comunicados de forma a atingir todo o público periodicamente."</p>
+        <p style="font-size:.88rem;color:var(--fg-3);margin-top:10px">A resposta mais longa reconhece o momento da empresa: <i>"por mais conhecedor da transformação da LOTS, que já está acontecendo, ainda enfrentamos operações com muitos problemas, e recursos humanos de mão e equipamentos atrapalha e toma muito tempo de cada um."</i></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>O quiz de NR-1 aplicado à coordenação</h2>
+      <p>Oito questões trabalhadas na sessão. Reproduzidas aqui porque funcionam como um resumo prático do que a coordenação precisa saber.</p></div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Pergunta</th><th>Resposta certa</th></tr></thead>
+        <tbody>
+          <tr><td>Equipe com alta segurança psicológica e baixa exigência está em que zona?</td><td>Zona de conforto — alta performance exige as duas coisas</td></tr>
+          <tr><td>Que comportamento do coordenador mais constrói segurança psicológica?</td><td>Admitir o próprio erro e perguntar "o que eu não estou vendo?"</td></tr>
+          <tr><td>Como responder a um quase-acidente relatado pelo próprio turno?</td><td>Agradecer o relato e investigar as causas, separando erro honesto de negligência</td></tr>
+          <tr><td>Como a NR-1 manda tratar os fatores de risco psicossocial?</td><td>Dentro do GRO: identificar, avaliar, prevenir e acompanhar, com registro no PGR</td></tr>
+          <tr><td>O que o STF decidiu na ADPF 1316?</td><td>Suspendeu as multas, mas a obrigação de gerenciar continua valendo</td></tr>
+          <tr><td>O que caracteriza um fator de risco psicossocial?</td><td>Aspectos da organização, da gestão e das relações de trabalho — não o diagnóstico da pessoa</td></tr>
+          <tr><td>Como agir diante de um relato de piadas de cunho sexual?</td><td>Acolher, não expor a vítima e encaminhar ao canal oficial ou ao RH</td></tr>
+          <tr><td>O que a Lei 14.457/2022 exige de empresas com CIPA?</td><td>Canal de denúncia de assédio e capacitação pelo menos a cada 12 meses</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note warn" style="margin-top:14px">
+      <p>Duas questões merecem destaque pelo que evitam na prática. <b>Assédio não se resolve com mediação</b> nem se condiciona a provas de quem relata — quem apura é o canal oficial. E <b>punir quem relata um quase-acidente ensina a esconder</b>: é assim que o indicador zera sem que o risco diminua.</p>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="panel" id="pane-m3-nr1" hidden>
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Aba temática do Módulo III</div>
+      <h2>NR-1 e Segurança Psicológica</h2>
+      <p>Esta aba reúne o que foi trabalhado com líderes e coordenadores sobre a norma, os números que explicam a urgência do tema no Brasil e uma análise do que a mudança da escala 6x1 pode significar em termos de risco psicossocial para uma operação como a da LOTS.</p>
+    </div>
+    <div class="lead-note">
+      <div class="eyebrow">Em uma frase</div>
+      <h3>A NR-1 transformou o que antes era "clima organizacional" em obrigação legal com registro no PGR</h3>
+      <p>Desde <b>26 de maio de 2026</b>, os fatores de risco psicossocial — sobrecarga, jornada, assédio, falta de clareza e os demais — precisam ser identificados, avaliados, prevenidos e acompanhados dentro do Programa de Gerenciamento de Riscos, do mesmo modo que um risco químico ou ergonômico. As multas estão temporariamente suspensas por decisão do STF; <b>a obrigação, não</b>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Conceito</div>
+      <h2>O que é segurança psicológica</h2>
+      <p>A definição trabalhada nas duas turmas, de Amy Edmondson (Harvard, 1999): a confiança compartilhada pela equipe de que ninguém será humilhado, punido ou excluído por perguntar, admitir um erro, discordar ou trazer um problema.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card"><div class="eyebrow">Perguntar</div><p style="font-size:.93rem;color:var(--fg-2);margin-top:7px">"Não entendi a rota. Pode explicar de novo?"</p></div>
+      <div class="card"><div class="eyebrow">Admitir erro</div><p style="font-size:.93rem;color:var(--fg-2);margin-top:7px">"Esqueci de conferir o lacre. Fui eu."</p></div>
+      <div class="card"><div class="eyebrow">Discordar</div><p style="font-size:.93rem;color:var(--fg-2);margin-top:7px">"Acho que essa escala vai deixar a frente parada."</p></div>
+      <div class="card"><div class="eyebrow">Trazer problema</div><p style="font-size:.93rem;color:var(--fg-2);margin-top:7px">"Quase atropelei alguém na balança hoje."</p></div>
+    </div>
+    <div class="note" style="margin-top:16px">
+      <h4>Não é ser bonzinho</h4>
+      <p>É o ponto em que o conceito mais se perde na prática — e o que a matriz abaixo corrige. Segurança psicológica não substitui exigência: ela é o que permite exigir muito <b>sem</b> humilhar ninguém. Equipe sem exigência e com muito acolhimento não é equipe segura: é equipe acomodada.</p>
+    </div>
+    <div class="mtx" style="margin-top:16px">
+      <div class="q"><div class="lbl">Alta segurança · baixa exigência</div><h4>Zona de conforto</h4><p>Todos se dão bem, mas ninguém é cobrado. O resultado não aparece.</p></div>
+      <div class="q good"><div class="lbl">Alta segurança · alta exigência</div><h4>Zona de aprendizagem e alta performance</h4><p>Exigência alta e liberdade para falar. É aqui que o erro é corrigido antes de virar acidente.</p></div>
+      <div class="q cold"><div class="lbl">Baixa segurança · baixa exigência</div><h4>Zona de apatia</h4><p>Ninguém arrisca e ninguém se importa. "Faço o meu e vou embora."</p></div>
+      <div class="q warn"><div class="lbl">Baixa segurança · alta exigência</div><h4>Zona de ansiedade</h4><p>Muita cobrança e medo de falar. O problema é escondido até estourar.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Mercado · Brasil</div>
+      <h2>Os números que explicam a urgência</h2>
+      <p>Dados apresentados à coordenação na mentoria. São eles que explicam por que o Ministério do Trabalho incluiu os riscos psicossociais na NR-1 — e por que o tema deixou de ser assunto de RH para se tornar assunto de conformidade.</p>
+    </div>
+    <div class="card">
+      <div class="stat"><div class="big">+194%</div><div class="txt">De crescimento nos <b>afastamentos por saúde mental</b> entre 2021 e 2025. Quase o triplo em quatro anos.</div></div>
+      <div class="stat"><div class="big">+493%</div><div class="txt">De aumento nos casos de <b>burnout</b>: de 823 afastamentos em 2021 para 4.880 em 2024.</div></div>
+      <div class="stat"><div class="big">166 mil</div><div class="txt">Afastamentos por <b>ansiedade</b> em 2025 — a quarta maior causa de afastamento do país.</div></div>
+      <div class="stat"><div class="big">63%</div><div class="txt">Dos afastados por saúde mental em 2025 eram <b>mulheres</b>: 346.613 casos.</div></div>
+      <div class="stat"><div class="big">R$ 3,5 bi</div><div class="txt">Custo estimado aos cofres públicos em 2025, somente com os benefícios previdenciários desses afastamentos.</div></div>
+      <p style="font-size:.78rem;color:var(--fg-3);margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">Fontes citadas no material da mentoria: Ministério da Previdência Social e INSS, veiculados por g1, InfoMoney, DGABC e Folhapress (2025–2026); Ministério do Trabalho e Emprego, Portarias 1.419/2024 e 765/2025.</p>
+    </div>
+    <div class="note plum" style="margin-top:14px">
+      <h4>Por que isso importa para o transporte</h4>
+      <p>A operação da LOTS reúne, ao mesmo tempo, quase todos os fatores que a literatura associa a risco psicossocial: jornada longa, trabalho em turnos, trabalho isolado na estrada, pressão de prazo do cliente e uma atividade em que a falha de atenção tem consequência física imediata. Não é um setor em que o tema seja periférico.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">A norma</div>
+      <h2>O que a NR-1 exige, em cinco passos</h2>
+      <p>A norma não pede programa de bem-estar, palestra nem ginástica laboral. Pede gerenciamento de risco — o mesmo ciclo já aplicado aos riscos físicos, químicos e ergonômicos.</p>
+    </div>
+    <div class="steps5">
+      <div class="st"><div class="n">01</div><h4>Identificar</h4><p>Levantar os fatores de risco psicossocial presentes na organização do trabalho, por função e por área.</p></div>
+      <div class="st"><div class="n">02</div><h4>Avaliar</h4><p>Medir a probabilidade e a severidade de cada um, com dados — não por impressão.</p></div>
+      <div class="st"><div class="n">03</div><h4>Prevenir</h4><p>Definir e implementar medidas de controle, com responsável e prazo.</p></div>
+      <div class="st"><div class="n">04</div><h4>Acompanhar</h4><p>Monitorar a eficácia das medidas e revisar quando a operação mudar.</p></div>
+      <div class="st"><div class="n">05</div><h4>Registrar</h4><p>Documentar tudo no PGR. O que não está no PGR, para a fiscalização, não foi feito.</p></div>
+    </div>
+    <div class="note warn" style="margin-top:16px">
+      <h4>O que caracteriza um fator de risco psicossocial</h4>
+      <p>São aspectos da <b>organização do trabalho, da gestão e das relações</b> — e não o diagnóstico ou a condição de saúde de uma pessoa. A norma não pede que a empresa avalie o estado emocional do trabalhador; pede que avalie o que a empresa faz que produz esse estado. A distinção importa também na prática: o papel do líder é observar o trabalho, nunca diagnosticar a pessoa.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Os oito fatores</div>
+      <h2>As categorias de risco psicossocial trabalhadas em sala</h2>
+      <p>Ao lado de cada categoria, como ela aparece — ou não — nas respostas dos 31 líderes da LOTS.</p>
+    </div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Categoria de risco</th><th>Como aparece na operação</th><th style="text-align:right">Líderes</th></tr></thead>
+        <tbody>
+          <tr><td><b>Organização do trabalho</b></td><td>Sobrecarga, jornada longa, falta de pessoal, ritmo excessivo, pausas curtas</td><td style="text-align:right"><b>21</b></td></tr>
+          <tr><td><b>Reconhecimento e recompensa</b></td><td>Esforço que não é visto; retorno que nunca vem</td><td style="text-align:right"><b>13</b></td></tr>
+          <tr><td><b>Demanda e controle</b></td><td>Metas e cobranças sem explicação ou sem recursos para cumprir</td><td style="text-align:right"><b>10</b></td></tr>
+          <tr><td><b>Comunicação e informação</b></td><td>Comunicação falha entre áreas, turnos e níveis</td><td style="text-align:right"><b>8</b></td></tr>
+          <tr><td><b>Suporte e canal</b></td><td>Falta de um caminho claro para encaminhar um problema</td><td style="text-align:right"><b>5</b></td></tr>
+          <tr><td><b>Relações interpessoais</b></td><td>Conflitos entre turnos ou áreas que não são resolvidos</td><td style="text-align:right"><b>5</b></td></tr>
+          <tr><td><b>Clima e segurança para falar</b></td><td>Medo de falar, de errar ou de ser punido por trazer um problema</td><td style="text-align:right"><b>3</b></td></tr>
+          <tr><td><b>Conduta e assédio</b></td><td>Desrespeito, piadas, constrangimento, assédio moral ou sexual</td><td style="text-align:right"><b>1</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note" style="margin-top:14px">
+      <p>As duas categorias com menos citações — medo de falar e assédio — são justamente as que menos aparecem em pesquisa declarada, mesmo anônima, em qualquer empresa. A leitura correta de um número baixo ali não é "não existe": é "não foi dito aqui". Elas se medem por outros caminhos, listados na aba <b>Plano de Ação para o RH</b>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Onde a norma está hoje</div>
+      <h2>Linha do tempo e o que está suspenso</h2>
+      <p>Este é o ponto que mais gera confusão nas empresas, e por isso foi tratado diretamente com a coordenação: houve decisão do STF, mas ela não revogou a obrigação.</p>
+    </div>
+    <div class="card">
+      <div class="law">
+        <div class="law-item"><div class="law-t">Ago/2024</div><div class="law-b"><h4>Portaria MTE 1.419/2024</h4><p>Inclui expressamente os fatores de risco psicossocial no Gerenciamento de Riscos Ocupacionais da NR-1, com registro obrigatório no PGR.</p></div></div>
+        <div class="law-item"><div class="law-t">Mai/2025</div><div class="law-b"><h4>Portaria MTE 765/2025</h4><p>Concede 12 meses de adequação, com caráter exclusivamente orientativo e educativo no período.</p></div></div>
+        <div class="law-item"><div class="law-t">26/05/2026</div><div class="law-b"><h4>Entrada em vigor</h4><p>Fim do prazo de adequação, sem nova prorrogação. A exigência passa a valer integralmente.</p></div></div>
+        <div class="law-item"><div class="law-t">25/06/2026</div><div class="law-b"><h4>Liminar na ADPF 1316</h4><p>O ministro André Mendonça suspende por 90 dias a aplicação de multas e sanções relativas às novas exigências psicossociais. O Plenário referenda a decisão em 18 de agosto, por unanimidade.</p></div></div>
+        <div class="law-item now"><div class="law-t">24/09/2026</div><div class="law-b"><h4>Prorrogação da suspensão</h4><p>A suspensão das sanções é estendida por mais 90 dias, com término previsto por volta de <b>23 de dezembro de 2026</b> — ou seja, nas próximas semanas.</p></div></div>
+      </div>
+    </div>
+    <div class="bo" style="margin-top:16px">
+      <div class="bo-col pos">
+        <h4>O que continua valendo</h4>
+        <ul>
+          <li><span>A obrigação de <b>identificar, avaliar, prevenir e acompanhar</b> os riscos psicossociais.</span></li>
+          <li><span>O <b>registro no PGR</b>, com medidas, responsáveis e prazos.</span></li>
+          <li><span>A <b>atuação da fiscalização</b>, que segue notificando e exigindo documentação.</span></li>
+          <li><span>As obrigações da <b>Lei 14.457/2022</b>: canal de denúncia de assédio e capacitação pelo menos a cada 12 meses em empresas com CIPA.</span></li>
+          <li><span>A responsabilidade civil e trabalhista da empresa em ação individual, que não depende de multa administrativa.</span></li>
+        </ul>
+      </div>
+      <div class="bo-col neg">
+        <h4>O que está suspenso</h4>
+        <ul>
+          <li><span>Apenas a <b>aplicação de multas e sanções administrativas</b> especificamente ligadas às novas exigências psicossociais.</span></li>
+          <li><span>A suspensão é <b>temporária e tem prazo</b>: vence por volta de 23 de dezembro de 2026.</span></li>
+          <li><span>Não há garantia de nova prorrogação, e o mérito da ADPF ainda não foi julgado.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="note warn" style="margin-top:14px">
+      <h4>A leitura prática para a LOTS</h4>
+      <p>A empresa está na janela final de um prazo que já foi prorrogado duas vezes. Quem usou a suspensão como pausa chega em 2027 sem inventário, sem PGR atualizado e com a fiscalização já ativa. Quem usou como prazo de implantação chega com o trabalho feito.</p>
+      <p>E há um dado interno que pesa nessa conta: na pesquisa da mentoria, <b>três dos sete coordenadores</b> apontaram "riscos psicossociais sem diagnóstico ou fora do PGR" como a maior vulnerabilidade da LOTS na NR-1. O diagnóstico da lacuna já está feito, internamente, pela própria coordenação.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Análise · a pedido da facilitadora</div>
+      <h2>O fim da escala 6x1 pode gerar impactos psicossociais?</h2>
+      <p>A Emenda Constitucional 141/2026, promulgada em 16 de outubro, substitui a escala 6x1 por dois dias de descanso semanal. A transição começa em <b>16 de dezembro de 2026</b>. A análise a seguir não é sobre o mérito da mudança — é sobre o que a <i>forma de implantá-la</i> pode produzir em uma operação contínua, à luz da NR-1.</p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">O que a emenda determina</div>
+      <div class="law" style="margin-top:12px">
+        <div class="law-item"><div class="law-t">A regra</div><div class="law-b"><h4>Dois dias de repouso semanal remunerado</h4><p>Um deles preferencialmente no domingo, <b>sem redução salarial</b>, pisos e vencimentos incluídos. O limite diário de 8 horas é mantido como regra geral.</p></div></div>
+        <div class="law-item now"><div class="law-t">16/12/2026</div><div class="law-b"><h4>Primeira fase</h4><p>Passam a valer os dois dias de descanso e o teto de <b>42 horas semanais</b>.</p></div></div>
+        <div class="law-item"><div class="law-t">16/12/2027</div><div class="law-b"><h4>Segunda fase</h4><p>O teto cai para <b>40 horas semanais</b>.</p></div></div>
+        <div class="law-item"><div class="law-t">Flexibilidade</div><div class="law-b"><h4>O que a negociação coletiva pode fazer</h4><p>Acordos e convenções podem ampliar a jornada diária para acomodar as 42 horas, mantidos os dois descansos, e definir regimes diferenciados de distribuição das folgas — inclusive <b>compensação pela média de duas folgas por semana no mês</b>, com pelo menos uma a cada sete dias.</p></div></div>
+      </div>
+      <p style="font-size:.78rem;color:var(--fg-3);margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">Emenda Constitucional 141/2026, originada da PEC 221/2019, aprovada no Senado em 14/10/2026 e promulgada em 16/10/2026. Regulamentação e divisores de jornada tratados no Decreto 13.173/2026. Conteúdo informativo; a aplicação concreta à LOTS depende da convenção coletiva da categoria e deve ser validada pelo jurídico e pelo DP.</p>
+    </div>
+
+    <div class="note good" style="margin-top:16px">
+      <h4>O ponto de partida honesto: em princípio, a mudança reduz risco psicossocial</h4>
+      <p>Jornada longa e descanso insuficiente são fatores de risco reconhecidos pela própria NR-1. Dois dias de folga por semana significam mais tempo de recuperação, menos privação de sono acumulada e menos fadiga — exatamente o oposto do que a norma quer evitar. Numa operação de transporte, menos fadiga é também menos risco de acidente.</p>
+      <p>O ponto de atenção, portanto, <b>não está na regra</b>. Está nas três alavancas que a empresa pode usar para absorvê-la.</p>
+    </div>
+
+    <div class="sec-head" style="margin-top:26px">
+      <div class="eyebrow">Pontos de atenção</div>
+      <h2>As três alavancas de ajuste e o risco de cada uma</h2>
+    </div>
+    <div class="gap-list">
+      <div class="gap">
+        <h4>1 · Jornada diária mais longa <span class="mag">Fadiga aguda</span></h4>
+        <p>Para caber 42 horas em cinco dias, a jornada diária sobe para cerca de 8h24 — e, com acordo coletivo, pode haver arranjos que concentrem ainda mais horas em menos dias. Em trabalho administrativo, isso é um incômodo. Em uma operação que dirige caminhão, opera equipamento e trabalha em pátio, cada hora adicional no fim do turno é hora de atenção reduzida.</p>
+        <p><b>O que observar:</b> onde a jornada diária aumentar, verificar se as pausas acompanharam o aumento, e tratar as duas últimas horas do turno como janela de risco — não como horas iguais às outras.</p>
+      </div>
+      <div class="gap">
+        <h4>2 · Compensação de folgas pela média do mês <span class="mag">Fadiga crônica</span></h4>
+        <p>É a alavanca mais relevante para a LOTS e a menos visível. A regra permite cumprir a média de duas folgas por semana <i>ao longo do mês</i>, exigindo apenas uma folga a cada sete dias. Na prática, isso autoriza sequências de várias semanas com uma única folga, compensadas por um bloco de descanso no fim do mês.</p>
+        <p>Formalmente a empresa fica em conformidade. Fisiologicamente, o descanso concentrado não repõe o que semanas consecutivas de jornada sem recuperação consumiram. É o tipo de arranjo que cumpre a lei trabalhista e <b>cria</b> o risco que a NR-1 manda gerenciar.</p>
+        <p><b>O que observar:</b> se a escala adotada gerar sequências de mais de duas semanas com folga única, isso deveria entrar no PGR como fator de risco identificado, com medida de controle, e não ser tratado apenas como assunto de escala.</p>
+      </div>
+      <div class="gap">
+        <h4>3 · Mesma carga, menos horas, sem contratação <span class="mag">Intensificação</span></h4>
+        <p>O risco mais provável de todos. Se o volume de operação permanece e as horas disponíveis diminuem, sem aumento de efetivo o ajuste acontece sozinho: mais tarefa por hora, menos folga entre atividades, pausas encurtadas, pressão maior sobre o líder para "dar conta". É intensificação do trabalho — risco psicossocial clássico, e invisível em qualquer indicador de jornada, porque as horas até diminuem.</p>
+        <p><b>O que observar:</b> dimensionar o efetivo necessário <i>antes</i> da transição, e não depois do primeiro mês de atraso. E tratar a eventual pressão sobre a liderança operacional como parte do risco, não como falha individual.</p>
+      </div>
+    </div>
+
+    <div class="note warn" style="margin-top:18px">
+      <h4>Por que, na LOTS, isso exige atenção especial</h4>
+      <p>A sobreposição entre a mudança e o diagnóstico interno é direta. "Sobrecarga, jornada longa e falta de pessoal" é a <b>vulnerabilidade número um</b> da LOTS na visão da liderança — 21 dos 31 líderes, nas duas unidades, em primeiro lugar com folga; 9 de 10 no Polo GO. E 6 dos 7 coordenadores apontaram o mesmo. Ou seja: o fator que a transição da escala tende a pressionar é precisamente o que a empresa já tem como mais frágil, <b>antes</b> de a mudança começar.</p>
+      <p>Além disso, o tema não é opcional sob a NR-1. Jornada, turnos, pausas e ritmo de trabalho são fatores de risco psicossocial expressamente previstos. Uma mudança estrutural de escala é, por definição, uma <b>alteração significativa na organização do trabalho</b> — e a norma manda revisar a avaliação de risco quando isso acontece. A transição da 6x1 não é só um assunto de DP e jurídico: é um gatilho de reavaliação do PGR.</p>
+    </div>
+
+    <div class="note plum" style="margin-top:14px">
+      <h4>Duas datas na mesma janela</h4>
+      <p>A primeira fase da nova escala entra em vigor em <b>16 de dezembro de 2026</b>. A suspensão das sanções da NR-1 vence por volta de <b>23 de dezembro de 2026</b>. As duas caem nos próximos quinze dias, durante a pausa de quase 60 dias do programa entre o Módulo III e o Módulo IV.</p>
+      <p>O Módulo IV, no início de fevereiro, encontra a operação já rodando na escala nova. É uma oportunidade boa de pauta: os riscos que os líderes trouxerem no Radar do turno virão, em parte, da própria transição — dados de campo sobre uma mudança recém-implantada, vindos de quem está no turno.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Responsabilidades</div>
+      <h2>Quem faz o quê</h2>
+      <p>Divisão apresentada na mentoria. Ela existe para evitar os dois erros simétricos: a empresa esperar que o líder resolva, e o líder achar que nada é com ele.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card" style="border-top:3px solid var(--accent)">
+        <div class="eyebrow">Empresa · SESMT · RH · Gerência</div>
+        <h4 style="font-size:1.02rem;margin-top:6px">Estrutura e conformidade</h4>
+        <ul style="margin:10px 0 0;padding-left:18px;font-size:.89rem;color:var(--fg-2);line-height:1.75">
+          <li>Inventário e avaliação dos riscos psicossociais</li>
+          <li>Registro e atualização no PGR</li>
+          <li>Canal de denúncia e apuração de assédio</li>
+          <li>Capacitação periódica, como exige a Lei 14.457/2022</li>
+          <li>Dimensionamento de efetivo e decisão sobre escalas</li>
+          <li>Retorno às demandas que sobem da operação</li>
+        </ul>
+      </div>
+      <div class="card" style="border-top:3px solid var(--plum)">
+        <div class="eyebrow">Coordenação</div>
+        <h4 style="font-size:1.02rem;margin-top:6px">Ponte e decisão</h4>
+        <ul style="margin:10px 0 0;padding-left:18px;font-size:.89rem;color:var(--fg-2);line-height:1.75">
+          <li>Receber o que o líder traz, sem minimizar</li>
+          <li>Decidir o que resolve no nível dela e o que sobe</li>
+          <li>Encaminhar ao SESMT ou ao RH quando couber</li>
+          <li>Dar retorno com data combinada</li>
+          <li>Registrar — o que não é registrado não existe no PGR</li>
+          <li>Dar o exemplo de autocontrole e de imparcialidade</li>
+        </ul>
+      </div>
+      <div class="card" style="border-top:3px solid var(--lots)">
+        <div class="eyebrow">Líder</div>
+        <h4 style="font-size:1.02rem;margin-top:6px">Sensor e primeiro cuidado</h4>
+        <ul style="margin:10px 0 0;padding-left:18px;font-size:.89rem;color:var(--fg-2);line-height:1.75">
+          <li>Observar os sinais no turno</li>
+          <li>Perguntar e ouvir sem julgar</li>
+          <li>Encaminhar ao coordenador ou ao canal</li>
+          <li>Acompanhar a pessoa depois</li>
+          <li>Não diagnosticar, não expor, não prometer segredo diante de risco à vida</li>
+          <li>Não tratar assédio em conversa informal</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Protocolo</div>
+      <h2>O papel do líder em cinco passos</h2>
+      <p>Com a fala pronta de cada passo. É o roteiro que o líder leva no Caderno e usa quando percebe algo no turno.</p>
+    </div>
+    <div class="steps5">
+      <div class="st"><div class="n">01</div><h4>Ver</h4><p>Perceber a mudança de padrão: a pessoa que mudou, o clima que pesou, o erro que repetiu.</p><div class="say">"Notei que esta semana está diferente."</div></div>
+      <div class="st"><div class="n">02</div><h4>Perguntar</h4><p>Abrir a conversa em particular, sobre o trabalho, sem sondar a vida pessoal.</p><div class="say">"Como você está? Tem algo no trabalho atrapalhando?"</div></div>
+      <div class="st"><div class="n">03</div><h4>Ouvir</h4><p>Ouvir até o fim, sem interromper, sem corrigir e sem dar conselho de imediato.</p><div class="say">"Entendi. Me conta mais."</div></div>
+      <div class="st"><div class="n">04</div><h4>Encaminhar</h4><p>Levar ao coordenador, ao SESMT, ao RH ou ao canal oficial, conforme o caso.</p><div class="say">"Vou levar isso para quem pode resolver."</div></div>
+      <div class="st"><div class="n">05</div><h4>Acompanhar</h4><p>Voltar depois. Encaminhar e esquecer é a forma mais rápida de perder a confiança da equipe.</p><div class="say">"Quero saber como ficou."</div></div>
+    </div>
+    <div class="note warn" style="margin-top:16px">
+      <h4>Os quatro limites do líder</h4>
+      <p><b>Não diagnosticar</b> — "você está com depressão" não é fala de líder. <b>Não expor</b> a pessoa em reunião, no grupo ou no pátio. <b>Não prometer segredo</b> quando houver risco à vida ou à segurança. <b>Não tratar assédio</b> em conversa informal: encaminhar ao canal oficial, que é quem apura.</p>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="panel" id="pane-m3-pesquisa" hidden>
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Dados primários do módulo</div>
+      <h2>Pesquisas e Percepções</h2>
+      <p>Três fontes nesta aba: a pesquisa de reação e opinião respondida por <b>31 líderes</b> das duas unidades, a pesquisa de NR-1 respondida por <b>7 coordenadores</b> — a primeira do programa — e as percepções da facilitadora levadas à mentoria.</p>
+    </div>
+    <div class="nums">
+      <div class="num hi"><div class="v">9,84</div><div class="k">Nota média de recomendação</div><div class="n">26 notas 10 e 5 notas 9</div></div>
+      <div class="num"><div class="v">100</div><div class="k">NPS</div><div class="n">Nenhum detrator nas duas turmas</div></div>
+      <div class="num"><div class="v">29</div><div class="k">Avaliaram como ótimo</div><div class="n">De 31 · os outros 2, como bom</div></div>
+      <div class="num"><div class="v">0</div><div class="k">Discordâncias nas escalas</div><div class="n">Nenhum "discordo" em 155 respostas</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Pesquisa de reação · 31 líderes</div>
+      <h2>Avaliação do encontro</h2>
+    </div>
+    <div class="card">
+      <div class="sb">
+        <div class="sb-row"><div class="q">O que achou do Módulo III</div>
+          <div class="sb-track">
+            <div class="sb-seg ok" style="width:93.5%">Ótimo · 29</div>
+            <div class="sb-seg bo" style="width:6.5%">2</div>
+          </div></div>
+      </div>
+      <div class="legend"><span><i style="background:var(--s)"></i> Ótimo</span><span><i style="background:var(--accent)"></i> Bom</span></div>
+      <div class="pair" style="margin-top:20px">
+        <div class="pair-row"><div class="lbl">Nota de recomendação, de 0 a 10</div>
+          <div class="pair-line sp"><div class="u">SP</div><div class="pair-track"><div class="pair-fill" style="width:100%"></div></div><div class="v">9,95</div></div>
+          <div class="pair-line go"><div class="u">GO</div><div class="pair-track"><div class="pair-fill" style="width:96.5%"></div></div><div class="v">9,60</div></div>
+        </div>
+      </div>
+      <p style="font-size:.88rem;color:var(--fg-2);margin-top:16px">É a melhor avaliação dos três módulos. Vale registrar que isso aconteceu no módulo mais denso e menos confortável do programa — o que trata de emoção, de risco psicossocial e de conflito. Conteúdo difícil não reduziu a adesão.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Pesquisa de opinião · 31 líderes</div>
+      <h2>Como a liderança percebe a segurança psicológica na LOTS</h2>
+      <p>Cinco afirmações numa escala de discordo totalmente a concordo totalmente. Os percentuais somam quem concorda e quem concorda totalmente. <b>Não houve uma única discordância</b> em nenhum dos cinco itens — os pontos que ficam abaixo de 100% são neutros, não negativos.</p>
+    </div>
+    <div class="card">
+      <div class="scale">
+        <div class="scale-row"><div class="q">Coordenação e gerência dão exemplo de autocontrole e respeito</div><div class="scale-track"><div class="scale-fill" style="width:100%"></div></div><div class="v">100%</div></div>
+        <div class="scale-row"><div class="q">Eu me sinto seguro para falar com a coordenação e a gerência</div><div class="scale-track"><div class="scale-fill" style="width:97%"></div></div><div class="v">97%</div></div>
+        <div class="scale-row"><div class="q">Recebo apoio e retorno quando levo um problema</div><div class="scale-track"><div class="scale-fill" style="width:94%"></div></div><div class="v">94%</div></div>
+        <div class="scale-row"><div class="q">Minha equipe se sente segura para falar, perguntar e admitir erro</div><div class="scale-track"><div class="scale-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+        <div class="scale-row low"><div class="q">Coordenação e gerência agem com imparcialidade nos conflitos</div><div class="scale-track"><div class="scale-fill" style="width:87%"></div></div><div class="v">87%</div></div>
+      </div>
+      <p style="font-size:.78rem;color:var(--fg-3);margin-top:14px">31 respostas por item. Em destaque, o item com mais respostas neutras.</p>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="note">
+        <h4>O que o resultado mais alto significa</h4>
+        <p>Os 100% em "dão exemplo de autocontrole" e os 97% em "me sinto seguro para falar com a coordenação" dizem algo importante: <b>a relação vertical funciona</b>. O líder confia em quem está acima dele. Esse é o ativo sobre o qual a missão Radar do turno se apoia — líder que não confia no coordenador não leva risco nenhum para ele.</p>
+      </div>
+      <div class="note warn">
+        <h4>O que o resultado mais baixo significa</h4>
+        <p>Imparcialidade nos conflitos é o único item abaixo de 90%, com quatro neutros — e é também o tema do módulo. Lido junto com os cinco registros de "conflitos entre áreas não resolvidos" no Polo SP, o padrão é consistente: não há acusação de injustiça, mas há reserva. Em conflito, nem todos têm certeza de que a decisão virá pelo mérito.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Comparação entre as unidades</div>
+      <h2>Onde os dois polos divergem</h2>
+      <p>Mesmas perguntas, duas unidades. As diferenças importam mais para a coordenação do que as médias.</p>
+    </div>
+    <div class="card">
+      <div class="pair">
+        <div class="pair-row"><div class="lbl">Minha equipe se sente segura para falar</div>
+          <div class="pair-line sp"><div class="u">SP</div><div class="pair-track"><div class="pair-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+          <div class="pair-line go"><div class="u">GO</div><div class="pair-track"><div class="pair-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+        </div>
+        <div class="pair-row"><div class="lbl">Eu me sinto seguro com coordenação e gerência</div>
+          <div class="pair-line sp"><div class="u">SP</div><div class="pair-track"><div class="pair-fill" style="width:100%"></div></div><div class="v">100%</div></div>
+          <div class="pair-line go"><div class="u">GO</div><div class="pair-track"><div class="pair-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+        </div>
+        <div class="pair-row"><div class="lbl">Imparcialidade da coordenação nos conflitos</div>
+          <div class="pair-line sp"><div class="u">SP</div><div class="pair-track"><div class="pair-fill" style="width:86%"></div></div><div class="v">86%</div></div>
+          <div class="pair-line go"><div class="u">GO</div><div class="pair-track"><div class="pair-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+        </div>
+        <div class="pair-row"><div class="lbl">Recebo apoio e retorno quando levo um problema</div>
+          <div class="pair-line sp"><div class="u">SP</div><div class="pair-track"><div class="pair-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+          <div class="pair-line go"><div class="u">GO</div><div class="pair-track"><div class="pair-fill" style="width:100%"></div></div><div class="v">100%</div></div>
+        </div>
+        <div class="pair-row"><div class="lbl">Percebe riscos psicossociais na equipe</div>
+          <div class="pair-line sp"><div class="u">SP</div><div class="pair-track"><div class="pair-fill" style="width:62%"></div></div><div class="v">62%</div></div>
+          <div class="pair-line go"><div class="u">GO</div><div class="pair-track"><div class="pair-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="note plum" style="margin-top:14px">
+      <p>A maior divergência é a última linha, e ela se inverte em relação ao que parece: o Polo GO, que <b>mais</b> enxerga riscos, é também o que <b>mais</b> diz receber retorno quando leva um problema — 100% contra 90%. Os dois dados andam juntos. Quem percebe que vale a pena relatar presta mais atenção; quem não tem certeza do retorno para de olhar.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Avaliação de aprendizagem · 31 líderes</div>
+      <h2>O que foi efetivamente absorvido</h2>
+      <p>Cinco questões de múltipla escolha ao fim do encontro. Aproveitamento geral de <b>87%</b>, média de 4,35 acertos em 5. A leitura por questão é mais útil que a média.</p>
+    </div>
+    <div class="card">
+      <div class="scale">
+        <div class="scale-row"><div class="q">O que a NR-1 exige da empresa quanto aos riscos psicossociais</div><div class="scale-track"><div class="scale-fill" style="width:100%"></div></div><div class="v">100%</div></div>
+        <div class="scale-row"><div class="q">O que é segurança psicológica</div><div class="scale-track"><div class="scale-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+        <div class="scale-row"><div class="q">Estratégia correta diante de descumprimento de regra de segurança</div><div class="scale-track"><div class="scale-fill" style="width:90%"></div></div><div class="v">90%</div></div>
+        <div class="scale-row low"><div class="q">Diferença entre autocontrole e passividade</div><div class="scale-track"><div class="scale-fill" style="width:77%"></div></div><div class="v">77%</div></div>
+        <div class="scale-row low"><div class="q">Qual dimensão da inteligência emocional é a empatia</div><div class="scale-track"><div class="scale-fill" style="width:77%"></div></div><div class="v">77%</div></div>
+      </div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="note good">
+        <h4>100% na questão da NR-1</h4>
+        <p>Os 31 líderes acertaram que a empresa deve identificar, avaliar, controlar e acompanhar os riscos psicossociais no gerenciamento de riscos ocupacionais. O conteúdo normativo foi o melhor absorvido do módulo — e era o mais novo para a turma.</p>
+      </div>
+      <div class="note warn">
+        <h4>77% na questão do autocontrole — e os erros são informativos</h4>
+        <p>Sete líderes erraram. Três responderam que "autocontrole é não demonstrar o que sente", três que "são a mesma coisa, os dois evitam conflito" e um que "passividade é a melhor forma de manter o clima bom". Não é desatenção: é a crença de fundo que o módulo foi desfazer. Vale retomar no Módulo IV.</p>
+      </div>
+    </div>
+    <div class="note" style="margin-top:12px">
+      <h4>Nota de leitura</h4>
+      <p>Na questão sobre a estratégia diante de descumprimento reiterado de regra de segurança, 28 dos 31 acertaram a <b>competição</b> — a única situação em que o líder não negocia. Dos três que erraram, dois escolheram "concessão" e um "evitação". São três líderes que, diante de regra de segurança descumprida, cederiam ou se afastariam. Para uma operação de transporte, esse é o erro de maior consequência prática das cinco questões.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Respostas abertas · líderes</div>
+      <h2>O que a liderança pede à coordenação, à gerência e ao RH</h2>
+      <p>Dezoito dos 31 líderes responderam. Os comentários mais relevantes, na íntegra.</p>
+    </div>
+    <div class="quotes">
+      <div class="quote long">
+        <p>"Ter um canal de comunicação direto, de modo que não exponha pessoas que se sentem retraídas para falar abertamente, retorno claro e objetivo das informações recebidas e planos de ações para resolver de modo que comece e termine sem sobrecarregar os turnos."</p>
+        <footer><div class="tagrow"><span class="pill sp">Polo SP</span><span class="score">Resposta mais completa da pesquisa</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Acredito mais na coordenação. Quanto à liderança, alguns assuntos ocorridos o líder não se posiciona e acaba passando despercebido — exemplo: carro dá problema no turno A, o líder não avisa os outros líderes e no outro dia toda a liderança é cobrada."</p>
+        <footer><div class="tagrow"><span class="pill sp">Polo SP</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Investir em capacitação de mão de obra local — exemplo: escola de formação de motoristas, efetivação maior de motoristas no término de safra."</p>
+        <footer><div class="tagrow"><span class="pill go">Polo GO</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Ser mais presente e apoiar em todas as situações, principalmente com o cliente."</p>
+        <footer><div class="tagrow"><span class="pill go">Polo GO</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Buscar diálogos entre gestores para minimizar as situações."</p>
+        <footer><div class="tagrow"><span class="pill sp">Polo SP</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Melhorar os valores das metas e colocar algo que dependeria somente dele para alcançar — exemplo: uso de EPIs e faltas."</p>
+        <footer><div class="tagrow"><span class="pill sp">Polo SP</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Envolver a equipe na apresentação dos resultados e novos projetos."</p>
+        <footer><div class="tagrow"><span class="pill sp">Polo SP</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Contratar mais efetivo e revisar as metas."</p>
+        <footer><div class="tagrow"><span class="pill go">Polo GO</span></div></footer>
+      </div>
+    </div>
+    <div class="note" style="margin-top:16px">
+      <h4>O que se repete nas 18 respostas</h4>
+      <p>Três blocos. <b>Efetivo, metas e procedimentos</b> aparecem em sete respostas — contratar, rever metas, revisar os POPs. <b>Canal e retorno</b> em quatro — comunicação mais clara, canal que não exponha quem fala, retorno objetivo. <b>Reconhecimento e carreira</b> em quatro — remuneração, plano de carreira para o líder, envolvimento nos resultados.</p>
+      <p>Vale observar o que <i>não</i> aparece: nenhuma resposta pede mais treinamento de comportamento. A liderança está pedindo condição de trabalho e retorno, não mais conteúdo.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Respostas abertas · coordenação</div>
+      <h2>O que a coordenação pede</h2>
+      <p>Sete responderam sobre o que precisam para se sentir preparados; quatro responderam sobre o que a LOTS deveria priorizar.</p>
+    </div>
+    <div class="quotes">
+      <div class="quote long">
+        <p>"A LOTS precisa de prioridades. Por mais conhecedor da transformação da LOTS, que já está acontecendo, ainda enfrentamos operações com muitos problemas, e recursos humanos de mão e equipamentos atrapalha e toma muito tempo de cada um."</p>
+        <footer><div class="tagrow"><span class="pill co">Coordenação</span><span class="score">Reconhece a transformação e aponta o custo dela</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Treinamento em todos os níveis de gestão e divulgação de comunicados ao público operacional."</p>
+        <footer><div class="tagrow"><span class="pill co">Coordenação</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Acolhimento e aproximação entre áreas."</p>
+        <footer><div class="tagrow"><span class="pill co">Coordenação</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Elaborar comunicados de forma a atingir todo o público periodicamente."</p>
+        <footer><div class="tagrow"><span class="pill co">Coordenação</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Treinamentos focados com todos os integrantes."</p>
+        <footer><div class="tagrow"><span class="pill co">Coordenação</span></div></footer>
+      </div>
+      <div class="quote">
+        <p>"Treinamento presencial, com todo o time."</p>
+        <footer><div class="tagrow"><span class="pill co">Coordenação</span></div></footer>
+      </div>
+    </div>
+    <div class="note plum" style="margin-top:16px">
+      <h4>Convergência entre os dois níveis</h4>
+      <p>"Acolhimento e aproximação entre áreas", dito pela coordenação, e "buscar diálogos entre gestores para minimizar as situações", dito por um líder do Polo SP, são a mesma frase escrita de dois lugares diferentes da hierarquia. É o conflito operação × manutenção aparecendo, de novo, por escrito e de forma anônima — nos dois níveis — enquanto na sala ele continua sendo tratado na brincadeira.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Mentoria · 4 de dezembro</div>
+      <h2>Percepções da facilitadora</h2>
+      <p>Os quatro pontos levados à coordenação na mentoria, na ordem em que foram tratados.</p>
+    </div>
+    <div class="rec">
+      <div class="rec-item"><div class="rec-n">01</div><div class="rec-b">
+        <h4>A aderência ao desafio de feedback do Módulo II</h4>
+        <p>No Polo SP, cerca de metade da turma não cumpriu as missões de feedback e não lançou os registros no sistema. No Polo GO, os líderes cumpriram e trouxeram exemplos. A diferença não está no material nem no conteúdo: está no acompanhamento. O pedido à coordenação do Polo SP foi cobrar e trazer o tema ao debate.</p>
+        <div class="who"><span class="pill sp">Polo SP</span><span class="pill">Ação da coordenação</span></div>
+      </div></div>
+      <div class="rec-item"><div class="rec-n">02</div><div class="rec-b">
+        <h4>A NR-1 ainda está distante da liderança</h4>
+        <p>Vale para as duas unidades. Os líderes precisam aprender a identificar os riscos psicossociais da sua área <i>antes</i> que eles se transformem em problema. O conteúdo foi absorvido na prova — 100% de acerto —, mas reconhecer a norma é diferente de enxergar o risco no turno. A missão Radar do turno é o teste disso, e depende de a coordenação receber e responder.</p>
+        <div class="who"><span class="pill sp">Polo SP</span><span class="pill go">Polo GO</span><span class="pill">NR-1</span></div>
+      </div></div>
+      <div class="rec-item"><div class="rec-n">03</div><div class="rec-b">
+        <h4>O conflito entre manutenção e operação continua sem ser assumido</h4>
+        <p>Terceiro módulo em que o tema é levado à sala e não é encarado. Nas palavras da facilitadora: a cada pergunta, <b>o assunto voltou leve, às vezes na brincadeira</b>, sem ser tratado como problema. A coordenação já confirmou, no Módulo II, que o conflito existe — reconheceu metas e responsabilidades vistas como separadas, olhar individualista da liderança e discussão recorrente sobre de quem é a responsabilidade pelos problemas.</p>
+        <div class="who"><span class="pill sp">Polo SP</span><span class="pill">Reincidente no M2 e no M3</span></div>
+      </div></div>
+      <div class="rec-item"><div class="rec-n">04</div><div class="rec-b">
+        <h4>A pausa de férias é o maior risco do programa agora</h4>
+        <p>Serão quase 60 dias sem encontro entre o Módulo III e o Módulo IV, previsto para o início de fevereiro. É tempo suficiente para o ritmo se perder e para os desafios caírem no esquecimento. A orientação à coordenação foi explícita: <b>cobrar o desafio na volta, antes do Módulo IV</b>, e não deixar a retomada para o dia do encontro.</p>
+        <div class="who"><span class="pill">Ação da coordenação</span><span class="pill">Até fevereiro</span></div>
+      </div></div>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="panel" id="pane-m3-rh" hidden>
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Síntese e recomendações</div>
+      <h2>Plano de Ação para o RH</h2>
+      <p>Esta aba reúne o que os dados do Módulo III sugerem, em ordem de urgência. São recomendações da consultoria, construídas a partir das respostas de 31 líderes e 7 coordenadores e do contexto normativo. A decisão sobre prioridade, prazo e viabilidade é da LOTS.</p>
+    </div>
+    <div class="lead-note">
+      <div class="eyebrow">O diagnóstico em três frases</div>
+      <h3>A relação vertical funciona; a horizontal e o ciclo de retorno não</h3>
+      <p><b>1.</b> O líder confia em quem está acima dele — 97% se sentem seguros para falar com a coordenação e 100% reconhecem o exemplo de autocontrole. Esse é o ativo. <b>2.</b> A fragilidade está entre áreas: imparcialidade em conflito é o item mais baixo (87%) e o conflito operação × manutenção está no terceiro módulo sem ser assumido. <b>3.</b> Sobrecarga, jornada e falta de pessoal é a vulnerabilidade número um para líderes (21 de 31) e para coordenadores (6 de 7) — e é exatamente o fator que a transição da escala 6x1 vai pressionar a partir de 16 de dezembro.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Janela imediata · próximas semanas</div>
+      <h2>O que não pode esperar fevereiro</h2>
+      <p>Três itens têm data. As duas primeiras são externas e caem antes do fim do mês.</p>
+    </div>
+    <div class="rec">
+      <div class="rec-item"><div class="rec-n">01</div><div class="rec-b">
+        <h4>Verificar se os riscos psicossociais já estão inventariados no PGR</h4>
+        <p>É o item que três dos sete coordenadores apontaram como a maior vulnerabilidade da LOTS na NR-1. A suspensão das sanções vence por volta de <b>23 de dezembro</b>; a obrigação nunca deixou de valer, e a fiscalização segue notificando. O que a pesquisa deste módulo produziu já é matéria-prima utilizável: há oito categorias de risco mapeadas, com contagem por unidade, vindas de quem está na operação.</p>
+        <div class="who"><span class="pill">RH + SESMT</span><span class="pill teste">Até dezembro</span></div>
+      </div></div>
+      <div class="rec-item"><div class="rec-n">02</div><div class="rec-b">
+        <h4>Tratar a transição da escala 6x1 como alteração relevante na organização do trabalho</h4>
+        <p>A primeira fase entra em vigor em <b>16 de dezembro</b>. A NR-1 manda revisar a avaliação de risco quando a organização do trabalho muda de forma significativa, e jornada, turnos e pausas são fatores de risco psicossocial expressos na norma. Na prática: definir com o DP e o jurídico qual arranjo de escala será adotado, e registrar no PGR qual risco esse arranjo cria e qual medida de controle o acompanha. Atenção especial a escalas que compensem folgas pela média mensal — a análise está na aba NR-1.</p>
+        <div class="who"><span class="pill">RH + DP + jurídico + SESMT</span><span class="pill teste">Dezembro</span></div>
+      </div></div>
+      <div class="rec-item"><div class="rec-n">03</div><div class="rec-b">
+        <h4>Combinar com a coordenação como os riscos do Radar do turno serão recebidos</h4>
+        <p>Os 31 líderes vão voltar com até 62 riscos mapeados, cada um com dado, impacto e proposta. Sem um destino definido, o material se perde e a missão ensina o oposto do que pretendia. Sugestão prática: um formato único de registro, um responsável por consolidar, e um retorno com data — mesmo que a resposta seja "não é possível agora, e o motivo é este". O retorno negativo com motivo preserva a confiança; o silêncio, não.</p>
+        <div class="who"><span class="pill">RH + coordenação</span><span class="pill teste">Antes da volta</span></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Até o Módulo IV · fevereiro</div>
+      <h2>O que a coordenação precisa fazer na pausa</h2>
+      <p>Quase 60 dias sem encontro. O risco é o programa esfriar.</p>
+    </div>
+    <div class="rec">
+      <div class="rec-item"><div class="rec-n">04</div><div class="rec-b">
+        <h4>Cobrar o desafio antes do encontro, não no dia dele</h4>
+        <p>A recomendação da facilitadora é retomar o Radar do turno na volta das férias, não em fevereiro. Uma cobrança no meio do intervalo muda o resultado de quem deixou para depois. Para o Polo SP, onde metade da turma não cumpriu as missões do Módulo II, isso é especialmente importante.</p>
+        <div class="who"><span class="pill">Coordenação</span><span class="pill sp">Atenção ao Polo SP</span></div>
+      </div></div>
+      <div class="rec-item"><div class="rec-n">05</div><div class="rec-b">
+        <h4>Fechar o ciclo das missões de feedback do Módulo II</h4>
+        <p>Há registros pendentes no sistema no Polo SP. O ponto não é o lançamento em si: é que feedback não praticado por dois meses volta ao ponto de partida. Vale um levantamento simples de quem lançou e quem não lançou, com conversa individual — usando, inclusive, a técnica do próprio Módulo II.</p>
+        <div class="who"><span class="pill sp">Polo SP</span><span class="pill">Coordenação</span></div>
+      </div></div>
+      <div class="rec-item"><div class="rec-n">06</div><div class="rec-b">
+        <h4>Dar retorno ao Polo GO sobre o canal de encaminhamento</h4>
+        <p>Três dos dez líderes do Polo GO apontaram "falta de um canal claro para encaminhar casos" — proporcionalmente o dobro do Polo SP. É a unidade que mais enxerga risco e a que menos sabe para onde levá-lo. Uma comunicação simples, dizendo qual é o caminho para cada tipo de caso — sobrecarga, conflito, assédio, saúde —, resolve boa parte disso sem custo.</p>
+        <div class="who"><span class="pill go">Polo GO</span><span class="pill">RH</span></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Estrutural · primeiro semestre</div>
+      <h2>Os três temas que vêm se repetindo há três módulos</h2>
+      <p>Não se resolvem com treinamento — e os dados já são suficientes para tratá-los.</p>
+    </div>
+    <div class="gap-list">
+      <div class="gap">
+        <h4>Conflito operação × manutenção <span class="mag">3 módulos</span></h4>
+        <p>Aparece em toda pesquisa anônima e em nenhuma conversa aberta. No Módulo II foi o silêncio; no Módulo III, a brincadeira. A coordenação já confirmou que existe. Cinco líderes do Polo SP o listam entre as maiores vulnerabilidades da empresa; nenhum do Polo GO o faz.</p>
+        <p><b>Sugestão já registrada no Módulo II e que continua valendo:</b> metas, projetos e indicadores <i>compartilhados</i> entre operação e manutenção, com desafios em que uma área fala pela outra. E, antes disso, uma definição escrita de papéis e responsabilidades na fronteira entre as duas — a discussão recorrente sobre "de quem é a responsabilidade" é sintoma de fronteira não definida, não de má vontade.</p>
+      </div>
+      <div class="gap">
+        <h4>Sobrecarga, jornada e efetivo <span class="mag">1º lugar nas duas pesquisas</span></h4>
+        <p>21 de 31 líderes e 6 de 7 coordenadores. Nove dos dez líderes do Polo GO. É o item mais citado de qualquer pergunta em qualquer módulo do programa, e é o único em que líderes e coordenação concordam integralmente.</p>
+        <p>Nenhuma ação de desenvolvimento comportamental atua sobre ele. É dimensionamento de efetivo, escala e volume contratado. O que o programa pode fazer — e fez — é documentá-lo com dados. O que a transição da escala 6x1 faz é aumentar a pressão sobre ele a partir de dezembro.</p>
+      </div>
+      <div class="gap">
+        <h4>Retorno às demandas que sobem <span class="mag">Apontado pela própria coordenação</span></h4>
+        <p>Dois dos sete coordenadores apontaram "falta de retorno às demandas trazidas pelos líderes" como vulnerabilidade da LOTS na NR-1. Quatro líderes pediram, em texto livre, "retorno claro e objetivo". É o mecanismo que faz todo o resto parar de funcionar: o líder percebe, relata, não tem resposta e para de relatar. A partir daí, o indicador melhora e o risco permanece.</p>
+        <p><b>Sugestão:</b> um compromisso simples e divulgado — toda demanda que sobe recebe resposta em um prazo definido, com motivo quando for negativa. É a medida de controle mais barata do PGR e a que mais sustenta as outras.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Monitoramento</div>
+      <h2>Onde os riscos psicossociais aparecem nos indicadores</h2>
+      <p>A NR-1 pede acompanhamento, e "indicadores pouco acompanhados" foi apontado por um coordenador como vulnerabilidade. Estes são os indicadores que a LOTS provavelmente já coleta e que, cruzados, dão o diagnóstico sem nova pesquisa.</p>
+    </div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Indicador</th><th>O que ele revela quando piora</th></tr></thead>
+        <tbody>
+          <tr><td>Absenteísmo e atestados, por turno e por área</td><td>Sobrecarga e adoecimento antes do afastamento formal</td></tr>
+          <tr><td>Afastamentos por CID de saúde mental</td><td>O risco que já se materializou — o indicador mais tardio de todos</td></tr>
+          <tr><td>Rotatividade por líder e por turno</td><td>Clima localizado; rotatividade alta sob um único líder raramente é coincidência</td></tr>
+          <tr><td>Horas extras, dobras e folgas não gozadas</td><td>Jornada real contra jornada prevista — o indicador central na transição da escala</td></tr>
+          <tr><td>Quase-acidentes relatados</td><td>Quando <b>cai</b>, pode significar menos risco ou menos confiança para relatar; ler junto com os demais</td></tr>
+          <tr><td>Registros no canal de denúncia</td><td>Volume zero em operação grande costuma indicar canal desconhecido, não ausência de casos</td></tr>
+          <tr><td>Reclamações trabalhistas com alegação de assédio ou sobrecarga</td><td>O que não foi tratado internamente e saiu da empresa</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note" style="margin-top:14px">
+      <p>Dois desses indicadores invertem o sinal — quase-acidentes e registros no canal. Nos dois casos, <b>queda pode ser piora</b>. É a diferença entre reduzir o risco e reduzir o relato, e é o erro de leitura mais comum em programas de segurança psicológica.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Ponto de método</div>
+      <h2>O que sustenta e o que desmonta o programa</h2>
+    </div>
+    <div class="bo">
+      <div class="bo-col pos">
+        <h4>O que sustenta o programa</h4>
+        <ul>
+          <li><span>Responder toda demanda que sobe, com motivo quando a resposta for negativa.</span></li>
+          <li><span>Registrar no PGR, com responsável e prazo — o que não está registrado não existe para a fiscalização.</span></li>
+          <li><span>Separar erro honesto de negligência, e agradecer quem relata.</span></li>
+          <li><span>Levar a definição de papéis entre operação e manutenção para o papel, não para a reunião.</span></li>
+        </ul>
+      </div>
+      <div class="bo-col neg">
+        <h4>O que desmonta</h4>
+        <ul>
+          <li><span>Tratar o tema como campanha de bem-estar. A NR-1 pede gerenciamento de risco, não palestra.</span></li>
+          <li><span>Usar a suspensão das multas como prazo. Ela vence em dezembro e a obrigação não estava suspensa.</span></li>
+          <li><span>Pedir que o líder identifique riscos e não dar retorno. O segundo relato não vem.</span></li>
+          <li><span>Tratar assédio em conversa informal ou em mediação. Quem apura é o canal oficial.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Observação final</div>
+      <h2>O que a coordenação pediu, literalmente</h2>
+    </div>
+    <div class="note plum">
+      <p>Sete coordenadores responderam o que precisam para se sentir mais preparados. <b>Seis disseram treinamento</b> e um disse "mais interação" — e, em quatro dessas respostas, o pedido não era para eles próprios: era <i>"em todos os níveis de gestão"</i>, <i>"com todos os integrantes"</i>, <i>"com todo o time"</i>.</p>
+      <p>Pode ser lido de duas maneiras, e as duas são verdadeiras. A primeira: a coordenação quer que a gerência e a operação passem pelo mesmo conteúdo que a liderança está recebendo, porque o alinhamento quebra onde o conteúdo não chega. A segunda: há uma lacuna de preparo reconhecida — dos sete, apenas dois avaliam o preparo da LOTS para a NR-1 como alto, e um o avalia como muito baixo.</p>
+    </div>
+  </section>
+
+</div>
+</div>
+<div class="panel" id="pane-m3-materiais" hidden>
+<div class="wrap">
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Módulo III</div>
+      <h2>Materiais aplicados</h2>
+      <p>Os mesmos arquivos usados nos encontros, em PDF. O Caderno do Líder foi entregue impresso a cada participante e contém os testes, as atividades e o espaço de registro da missão.</p>
+    </div>
+    <div class="files">
+      <a class="file" href="materiais/sou-lider-lots-modulo-3-f2da4074.pdf" target="_blank" rel="noopener">
+        <span class="ext">PDF</span>
+        <div><h4>Sou Líder LOTS · Módulo III</h4><p>Material completo aplicado nos encontros presenciais das duas unidades. 27 páginas.</p><div class="open">Abrir →</div></div>
+      </a>
+      <a class="file" href="materiais/caderno-do-lider-modulo-3-75f3f13d.pdf" target="_blank" rel="noopener">
+        <span class="ext">PDF</span>
+        <div><h4>Caderno do Líder · Módulo III</h4><p>Testes, atividades, Rota da Mediação e registro da missão Radar do turno. 8 páginas.</p><div class="open">Abrir →</div></div>
+      </a>
+      <a class="file" href="materiais/mentoria-coordenadores-modulo-3-a349abbc.pdf" target="_blank" rel="noopener">
+        <span class="ext">PDF</span>
+        <div><h4>Mentoria dos Coordenadores · Módulo III</h4><p>Material da sessão online, com os dados de mercado, o quiz de NR-1 e as percepções da facilitadora. 35 páginas.</p><div class="open">Abrir →</div></div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">O que há dentro do Caderno</div>
+      <h2>Caderno do Líder</h2>
+      <p>Sete seções. É o material que fica com o líder e que ele leva ao turno.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="eyebrow">01</div><h4 style="font-size:1rem;margin-top:5px">Antes de começar</h4><p style="font-size:.88rem;color:var(--fg-2);margin-top:6px">Retrovisor das missões do Módulo II e o que esperar do encontro.</p></div>
+      <div class="card"><div class="eyebrow">02</div><h4 style="font-size:1rem;margin-top:5px">Inteligência emocional</h4><p style="font-size:.88rem;color:var(--fg-2);margin-top:6px">As cinco dimensões com exemplos da operação, o teste do painel emocional e o exercício autocontrole × passividade.</p></div>
+      <div class="card"><div class="eyebrow">03</div><h4 style="font-size:1rem;margin-top:5px">Segurança psicológica</h4><p style="font-size:.88rem;color:var(--fg-2);margin-top:6px">As quatro situações-teste, a matriz das quatro zonas e a análise de risco em trios.</p></div>
+      <div class="card"><div class="eyebrow">04</div><h4 style="font-size:1rem;margin-top:5px">Gestão de conflitos</h4><p style="font-size:.88rem;color:var(--fg-2);margin-top:6px">Conflito × confronto, o teste de estilo em conflitos e as cinco estratégias com quando usar cada uma.</p></div>
+      <div class="card"><div class="eyebrow">05</div><h4 style="font-size:1rem;margin-top:5px">Imparcialidade e mediação</h4><p style="font-size:.88rem;color:var(--fg-2);margin-top:6px">As cinco armadilhas do líder torcedor e a Rota da Mediação em seis paradas, com a frase-guia de cada uma.</p></div>
+      <div class="card"><div class="eyebrow">06</div><h4 style="font-size:1rem;margin-top:5px">Desafio de aplicabilidade</h4><p style="font-size:.88rem;color:var(--fg-2);margin-top:6px">A missão Radar do turno, com campos para dado, impacto, proposta e a resposta do coordenador.</p></div>
+      <div class="card"><div class="eyebrow">07</div><h4 style="font-size:1rem;margin-top:5px">Dica da facilitadora</h4><p style="font-size:.88rem;color:var(--fg-2);margin-top:6px">"Ninguém aprende inteligência emocional lendo — aprende no turno, errando e ajustando. Perceber já é metade do caminho."</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Referências</div>
+      <h2>Base conceitual e fontes</h2>
+    </div>
+    <div class="card">
+      <ul style="margin:0;padding-left:20px;font-size:.92rem;color:var(--fg-2);line-height:1.85">
+        <li><b>Inteligência emocional</b> — Salovey e Mayer (1990); Daniel Goleman (1995), as cinco dimensões.</li>
+        <li><b>Segurança psicológica</b> — Amy Edmondson, Harvard Business School (1999); Projeto Aristóteles, Google.</li>
+        <li><b>Estratégias de conflito</b> — modelo Thomas-Kilmann: competição, colaboração, concessão, evitação e acordo.</li>
+        <li><b>NR-1 e riscos psicossociais</b> — Ministério do Trabalho e Emprego, Portarias 1.419/2024 e 765/2025; vigência em 26/05/2026.</li>
+        <li><b>Situação no STF</b> — ADPF 1316, liminar de 25/06/2026 referendada pelo Plenário em 18/08/2026 e prorrogada em 24/09/2026.</li>
+        <li><b>Assédio e canal de denúncia</b> — Lei 14.457/2022, arts. 23 e seguintes.</li>
+        <li><b>Jornada e descanso semanal</b> — Emenda Constitucional 141/2026, promulgada em 16/10/2026; Decreto 13.173/2026.</li>
+        <li><b>Dados de afastamento</b> — Ministério da Previdência Social e INSS, veiculados por g1, InfoMoney, DGABC e Folhapress (2025–2026).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Pendências</div>
+      <h2>O que ainda será incluído</h2>
+    </div>
+    <div class="files">
+      <span class="file off">
+        <span class="ext">PDF</span>
+        <div><h4>Relatórios individuais dos coordenadores · Módulo I</h4><p>Um relatório por coordenador, com o perfil comportamental e as recomendações de desenvolvimento. Aguardando envio.</p></div>
+      </span>
+      <span class="file off">
+        <span class="ext">XLS</span>
+        <div><h4>Consolidado da missão Radar do turno</h4><p>Riscos psicossociais mapeados pelos 31 líderes, para consolidação até o Módulo IV.</p></div>
+      </span>
+    </div>
+  </section>
+
+</div>
+</div>
+</div><!-- /mod-m3 -->
 
 <div id="mod-m4" hidden><div class="panel"><div class="wrap"><div class="soon">
   <div class="m">M4</div><h2>Gestão de Pessoas</h2>
@@ -2507,7 +3781,7 @@ footer .c b{color:#fff;font-weight:600;font-family:var(--display)}
     else { mod = 'm1'; tab = {prudente:'polosp', mineiros:'pologo'}[h] || h; }
     if (tab && !tabsOf(mod).some(function(t){ return t.dataset.tab === tab; })) tab = null;
   }
-  showModule(mod || 'm2', tab);
+  showModule(mod || 'm3', tab);
 })();
 </script>
 
